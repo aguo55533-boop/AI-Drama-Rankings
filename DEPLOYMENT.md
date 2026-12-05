@@ -137,15 +137,34 @@ git push origin main
 
 见 `.env.example`。
 
-### GitHub Actions Secrets
+### 每天 07:00 自动更新（已配置）
 
-| Secret | 用途 |
-| --- | --- |
-| `JUCHAICHAI_COOKIE` | 每日抓取剧拆拆榜单与封面 |
+链路：
+
+1. GitHub Actions 工作流 `.github/workflows/daily-fetch.yml`  
+2. 定时：`cron: "0 23 * * *"`（UTC）= **北京时间每天 07:00**  
+3. 执行 `npm run fetch` → 提交 `data/` → **自动部署 Netlify**
+
+仓库 → **Settings → Secrets and variables → Actions**，添加：
+
+| Secret | 用途 | 如何获取 |
+| --- | --- | --- |
+| `JUCHAICHAI_COOKIE` | **必填**。剧拆拆登录 Cookie | 浏览器登录 juchaichai → DevTools → Application → Cookies，复制整段（至少含 `__Secure-authjs.session-token`） |
+| `NETLIFY_AUTH_TOKEN` | 抓取后自动发布到 Netlify | [app.netlify.com/user/applications](https://app.netlify.com/user/applications) → Personal access tokens → New access token |
+| `NETLIFY_SITE_ID` | Netlify 站点 ID | 填：`0cc6aa87-66a4-40ea-a1d6-d071450a930b` |
+| `NETLIFY_BUILD_HOOK` | 可选。已连接 Git 时的 Build Hook | Netlify → Site → Build & deploy → Build hooks |
+
+配好后建议手动跑一次验证：
+
+仓库 → **Actions** → **Daily Drama Trends Fetch** → **Run workflow**
+
+成功后打开 https://ai-drama-rankings.netlify.app 看「最近更新」时间是否变化。
+
+> GitHub 定时任务可能延迟数分钟到十几分钟，属正常现象。
 
 ### Vercel
 
-当前生产读取部署包内 `data/`，一般无需在 Vercel 配置抓取 Cookie。
+备用站点读取部署包内 `data/`；抓取 Cookie 只放在 GitHub Secrets，不要放进 Vercel。
 
 ---
 

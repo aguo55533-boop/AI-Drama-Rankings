@@ -17,5 +17,6 @@ npm start              # http://127.0.0.1:3780
 
 详见 [DEPLOYMENT.md](./DEPLOYMENT.md)。
 
-- **生产站点**：GitHub + Vercel Production Domain
-- **每日更新**：GitHub Actions（北京时间 07:00）抓取并提交 `data/`，触发 Vercel 自动部署
+- **生产站点**：https://ai-drama-rankings.netlify.app （Netlify）
+- **每日更新**：GitHub Actions 北京时间 07:00 抓取 → 提交 `data/` → 自动部署 Netlify  
+  需配置 Secrets：`JUCHAICHAI_COOKIE`、`NETLIFY_AUTH_TOKEN`、`NETLIFY_SITE_ID`（详见 DEPLOYMENT.md）

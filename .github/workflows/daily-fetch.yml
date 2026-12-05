@@ -2,7 +2,7 @@ name: Daily Drama Trends Fetch
 
 on:
   schedule:
-    # 北京时间每天 07:00 = UTC 23:00（前一天）
+    # 北京时间每天 07:00 = UTC 23:00
     - cron: "0 23 * * *"
   workflow_dispatch:
 
@@ -30,19 +30,45 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Require cookie secret
+        env:
+          JUCHAICHAI_COOKIE: ${{ secrets.JUCHAICHAI_COOKIE }}
+        run: |
+          if [ -z "$JUCHAICHAI_COOKIE" ]; then
+            echo "::error::缺少 GitHub Secret JUCHAICHAI_COOKIE。请到仓库 Settings → Secrets and variables → Actions 添加剧拆拆登录 Cookie。"
+            exit 1
+          fi
+
       - name: Fetch rankings
         env:
           JUCHAICHAI_COOKIE: ${{ secrets.JUCHAICHAI_COOKIE }}
         run: npm run fetch
 
       - name: Commit updated data
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/latest.json data/fetch-status.json data/covers data/history || true
           if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No data changes"
           else
             git commit -m "chore: update overseas drama rankings $(date -u +%Y-%m-%d)"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      # 抓取入库后发布到 Netlify（不依赖站点是否连接 Git）
+      - name: Deploy Netlify production
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+        run: |
+          if [ -z "$NETLIFY_AUTH_TOKEN" ] || [ -z "$NETLIFY_SITE_ID" ]; then
+            echo "::warning::未配置 NETLIFY_AUTH_TOKEN / NETLIFY_SITE_ID，已跳过自动部署。数据已写入 Git，请手动 netlify deploy 或补齐 Secrets。"
+            exit 0
+          fi
+          npm run build:netlify
+          npx netlify-cli deploy --prod --dir=dist --message "daily rankings $(date -u +%F)"
