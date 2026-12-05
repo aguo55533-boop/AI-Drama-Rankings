@@ -1,6 +1,8 @@
-# NG海外风向标
+# AI-Drama-Rankings · NG海外风向标
 
 多平台海外短剧热门榜（ReelShort / DramaBox / NetShort 等 14 个平台），支持按平台筛选浏览。
+
+仓库：https://github.com/aguo55533-boop/AI-Drama-Rankings
 
 ## 本地运行
 
@@ -15,5 +17,5 @@ npm start              # http://127.0.0.1:3780
 
 详见 [DEPLOYMENT.md](./DEPLOYMENT.md)。
 
-- **生产站点**：GitHub 私有仓库 + Vercel Production Domain
+- **生产站点**：GitHub + Vercel Production Domain
 - **每日更新**：GitHub Actions（北京时间 07:00）抓取并提交 `data/`，触发 Vercel 自动部署
