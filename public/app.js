@@ -42,6 +42,22 @@ function formatTime(iso) {
   }).format(d);
 }
 
+function showFatal(message) {
+  syncInfo.textContent = "加载失败";
+  boardTitle.textContent = "热门榜";
+  boardSub.textContent = "";
+  platformNav.innerHTML = "";
+  rankList.innerHTML = `<div class="empty">${message}</div>`;
+}
+
+async function fetchJson(url) {
+  const res = await fetch(url, { credentials: "same-origin" });
+  if (!res.ok) {
+    throw new Error(`${url} → ${res.status}`);
+  }
+  return res.json();
+}
+
 function renderPlatformNav() {
   platformNav.innerHTML = "";
   platforms.forEach((p) => {
@@ -56,7 +72,10 @@ function renderPlatformNav() {
       url.searchParams.set("platform", p.id);
       history.replaceState({}, "", url);
       renderPlatformNav();
-      loadBoard(p.id);
+      loadBoard(p.id).catch((err) => {
+        console.error(err);
+        showFatal("榜单加载失败，请刷新重试。");
+      });
     });
     platformNav.appendChild(btn);
   });
@@ -81,6 +100,7 @@ function renderList(items) {
     const img = node.querySelector(".poster");
     img.src = item.localCoverUrl || "";
     img.alt = item.title || "";
+    img.decoding = "async";
 
     node.querySelector(".title-en").textContent = item.title || "—";
     node.querySelector(".title-zh").textContent = item.titleZh
@@ -144,8 +164,7 @@ function renderBoard(data) {
 }
 
 async function loadPlatforms() {
-  const res = await fetch("/api/platforms");
-  const data = await res.json();
+  const data = await fetchJson("/api/platforms");
   platforms = data.platforms || [];
   if (!currentPlatform || !platforms.some((p) => p.id === currentPlatform)) {
     currentPlatform = platforms[0]?.id || "reelshort";
@@ -154,18 +173,15 @@ async function loadPlatforms() {
 }
 
 async function loadBoard(platformId) {
-  const res = await fetch(`/api/latest?platform=${encodeURIComponent(platformId)}`);
-  if (!res.ok) {
-    renderBoard(null);
-    return;
-  }
-  renderBoard(await res.json());
+  const data = await fetchJson(
+    `/api/latest?platform=${encodeURIComponent(platformId)}`,
+  );
+  renderBoard(data);
 }
 
 async function loadStatus() {
   try {
-    const res = await fetch("/api/status");
-    const data = await res.json();
+    const data = await fetchJson("/api/status");
     if (data.ok === true) {
       fetchStatus.dataset.ok = "true";
       fetchStatus.textContent = `最近同步成功 · ${formatTime(data.at)} · ${data.platformCount ?? "?"} 平台 · ${data.itemCount ?? "?"} 部`;
@@ -180,6 +196,15 @@ async function loadStatus() {
   }
 }
 
-await loadPlatforms();
-await loadBoard(currentPlatform);
-await loadStatus();
+async function boot() {
+  try {
+    await loadPlatforms();
+    await loadBoard(currentPlatform);
+    await loadStatus();
+  } catch (err) {
+    console.error(err);
+    showFatal("页面加载失败，请检查网络后刷新。若在微信中打开，可点右上角用浏览器打开。");
+  }
+}
+
+boot();
