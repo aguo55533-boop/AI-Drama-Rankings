@@ -1,0 +1,25 @@
+{
+  "name": "overseas-drama-rank",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "NG海外风向标：多平台海外短剧热门榜",
+  "scripts": {
+    "login": "node scripts/login.mjs",
+    "import-cookie": "node scripts/import-cookie.mjs",
+    "fetch": "node scripts/fetch.mjs",
+    "start": "node server.mjs",
+    "schedule:install": "node scripts/install-schedule.mjs",
+    "schedule:uninstall": "node scripts/uninstall-schedule.mjs",
+    "check": "node --check app.mjs && node --check server.mjs && node --check api/index.mjs && node --check scripts/fetch.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.57.0"
+  }
+}

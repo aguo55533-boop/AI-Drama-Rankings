@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NG海外风向标</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css?v=6" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <header class="top">
+      <div class="brand">
+        <span class="brand-mark">NG</span>
+        <div>
+          <p class="brand-kicker">Overseas Short Drama Board</p>
+          <h1>NG海外风向标</h1>
+        </div>
+      </div>
+      <p id="syncInfo" class="sync-info">加载中…</p>
+    </header>
+
+    <main>
+      <nav class="platform-nav" aria-label="平台筛选" id="platformNav"></nav>
+
+      <section class="board" aria-labelledby="boardTitle">
+        <div class="board-head">
+          <h2 id="boardTitle">热门榜</h2>
+          <p id="boardSub">英语 · 当前热门</p>
+        </div>
+        <ol class="rank-list" id="rankList"></ol>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p id="fetchStatus" class="fetch-status"></p>
+    </footer>
+
+    <template id="rankItemTpl">
+      <li class="rank-item">
+        <article class="rank-card">
+          <div class="rank-num"></div>
+          <div class="poster-wrap">
+            <img class="poster" alt="" loading="lazy" />
+          </div>
+          <div class="rank-body">
+            <h3 class="title-en"></h3>
+            <p class="title-zh"></p>
+            <p class="tag-label"></p>
+            <div class="meta-row">
+              <span class="episodes"></span>
+              <span class="metric-value"></span>
+            </div>
+            <p class="short-synopsis"></p>
+            <div class="synopsis-panel">
+              <p class="synopsis-label">简介</p>
+              <div class="synopsis-clip">
+                <div class="synopsis-full">
+                  <p class="synopsis-en"></p>
+                  <p class="synopsis-zh"></p>
+                </div>
+              </div>
+              <button type="button" class="synopsis-toggle" hidden aria-expanded="false">
+                <span class="synopsis-toggle-text">展开全部</span>
+                <svg class="synopsis-arrow" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+                  <path
+                    d="M5 7.5 10 12.5 15 7.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      </li>
+    </template>
+
+    <script src="/app.js?v=6" type="module"></script>
+  </body>
+</html>

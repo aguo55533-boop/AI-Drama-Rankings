@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# secrets & local auth
+.env
+.env.*
+!.env.example
+.auth/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log
+npm-debug.log*
+
+# Vercel
+.vercel/
+
+# local scheduler logs
+data/cron-*.log
+
+# temp scrape artifacts
+data/_raw_boards.json
+data/_cover_jobs.json
+data/_cover_exprs/
