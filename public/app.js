@@ -8,6 +8,7 @@ const tpl = document.getElementById("rankItemTpl");
 
 let platforms = [];
 let currentPlatform = new URLSearchParams(location.search).get("platform") || "";
+let latestBundle = null;
 
 function formatViews(value) {
   const n = Number(value);
@@ -51,11 +52,57 @@ function showFatal(message) {
 }
 
 async function fetchJson(url) {
-  const res = await fetch(url, { credentials: "same-origin" });
+  const res = await fetch(url, { credentials: "same-origin", cache: "no-cache" });
   if (!res.ok) {
     throw new Error(`${url} → ${res.status}`);
   }
   return res.json();
+}
+
+/** 优先静态 JSON（Netlify / CDN）；兼容旧 /api 路由 */
+async function loadLatestBundle() {
+  if (latestBundle) return latestBundle;
+  try {
+    latestBundle = await fetchJson("/data/latest.json");
+    return latestBundle;
+  } catch (staticErr) {
+    console.warn("static latest failed, try api", staticErr);
+    const platformsRes = await fetchJson("/api/platforms");
+    const firstId =
+      platformsRes.platforms?.[0]?.id ||
+      currentPlatform ||
+      "reelshort";
+    const board = await fetchJson(
+      `/api/latest?platform=${encodeURIComponent(currentPlatform || firstId)}`,
+    );
+    latestBundle = {
+      platforms: platformsRes.platforms || board.platforms || [],
+      boards: board.items
+        ? [
+            {
+              platform: board.platform,
+              platformName: board.platformName,
+              language: board.language,
+              itemCount: board.itemCount,
+              syncedAt: board.syncedAt,
+              items: board.items,
+              tags: board.tags,
+              total: board.total,
+            },
+          ]
+        : [],
+      fetchedAt: board.fetchedAt || platformsRes.fetchedAt,
+      syncedAt: board.syncedAt || platformsRes.syncedAt,
+    };
+    return latestBundle;
+  }
+}
+
+function pickBoard(data, platformId) {
+  const boards = data?.boards || [];
+  if (!boards.length) return null;
+  if (!platformId) return boards[0];
+  return boards.find((b) => b.platform === platformId) || boards[0];
 }
 
 function scrollActivePlatformIntoView() {
@@ -176,7 +223,7 @@ function renderBoard(data) {
 }
 
 async function loadPlatforms() {
-  const data = await fetchJson("/api/platforms");
+  const data = await loadLatestBundle();
   platforms = data.platforms || [];
   if (!currentPlatform || !platforms.some((p) => p.id === currentPlatform)) {
     currentPlatform = platforms[0]?.id || "reelshort";
@@ -185,15 +232,36 @@ async function loadPlatforms() {
 }
 
 async function loadBoard(platformId) {
-  const data = await fetchJson(
-    `/api/latest?platform=${encodeURIComponent(platformId)}`,
-  );
-  renderBoard(data);
+  const data = await loadLatestBundle();
+  const board = pickBoard(data, platformId);
+  if (!board) {
+    renderBoard(null);
+    return;
+  }
+  renderBoard({
+    fetchedAt: data.fetchedAt,
+    syncedAt: board.syncedAt || data.syncedAt,
+    category: data.category,
+    scope: data.scope,
+    language: board.language || data.language,
+    platform: board.platform,
+    platformName: board.platformName,
+    platforms: data.platforms,
+    total: board.total,
+    itemCount: board.itemCount,
+    tags: board.tags,
+    items: board.items,
+  });
 }
 
 async function loadStatus() {
   try {
-    const data = await fetchJson("/api/status");
+    let data;
+    try {
+      data = await fetchJson("/data/fetch-status.json");
+    } catch {
+      data = await fetchJson("/api/status");
+    }
     if (data.ok === true) {
       fetchStatus.dataset.ok = "true";
       fetchStatus.textContent = `最近同步成功 · ${formatTime(data.at)} · ${data.platformCount ?? "?"} 平台 · ${data.itemCount ?? "?"} 部`;
@@ -215,9 +283,7 @@ async function boot() {
     await loadStatus();
   } catch (err) {
     console.error(err);
-    showFatal(
-      "页面加载失败。国内手机访问 *.vercel.app 常被拦截，请改用已绑定的自定义域名；微信内可点右上角「在浏览器打开」后重试。",
-    );
+    showFatal("页面加载失败，请检查网络后刷新。微信内可点右上角「在浏览器打开」。");
   }
 }
 
