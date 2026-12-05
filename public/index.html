@@ -9,22 +9,12 @@
     <meta name="theme-color" content="#07131f" />
     <meta name="format-detection" content="telephone=no" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <title>NG海外风向标</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
+    <meta
+      name="description"
+      content="NG海外风向标：多平台海外短剧热门榜"
     />
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
-        rel="stylesheet"
-      />
-    </noscript>
-    <link rel="stylesheet" href="/styles.css?v=8" />
+    <title>NG海外风向标</title>
+    <link rel="stylesheet" href="/styles.css?v=9" />
   </head>
   <body>
     <div class="atmosphere" aria-hidden="true"></div>
@@ -47,12 +37,17 @@
           <h2 id="boardTitle">热门榜</h2>
           <p id="boardSub">英语 · 当前热门</p>
         </div>
-        <ol class="rank-list" id="rankList"></ol>
+        <ol class="rank-list" id="rankList">
+          <li class="empty boot-hint">正在加载榜单…</li>
+        </ol>
       </section>
     </main>
 
     <footer class="foot">
       <p id="fetchStatus" class="fetch-status"></p>
+      <p class="access-hint">
+        若长时间无法打开：国内手机网络访问 <code>*.vercel.app</code> 常被拦截，请绑定自定义域名后访问；微信内可点右上角「在浏览器打开」。
+      </p>
     </footer>
 
     <template id="rankItemTpl">
@@ -98,6 +93,10 @@
       </li>
     </template>
 
-    <script src="/app.js?v=8" type="module"></script>
+    <noscript>
+      <p class="empty">请开启 JavaScript 后访问本站。</p>
+    </noscript>
+    <!-- 不用 type=module，兼容微信内置浏览器 / 旧 WebView -->
+    <script src="/app.js?v=9" defer></script>
   </body>
 </html>

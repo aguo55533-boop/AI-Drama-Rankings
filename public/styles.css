@@ -9,8 +9,8 @@
   --danger: #ff6b7a;
   --shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
   --radius: 18px;
-  --font-display: "Syne", "PingFang SC", "Noto Sans SC", sans-serif;
-  --font-body: "Instrument Sans", "PingFang SC", "Noto Sans SC", sans-serif;
+  --font-display: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-body: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
   --page-pad: clamp(14px, 4vw, 24px);
   --content-max: 1100px;
   --poster-w: 120px;
@@ -443,6 +443,23 @@ main {
   border: 1px dashed var(--line);
   border-radius: var(--radius);
   color: var(--muted);
+  list-style: none;
+}
+
+.boot-hint {
+  padding: 28px 16px;
+}
+
+.access-hint {
+  margin: 12px 0 0;
+  color: rgba(142, 171, 196, 0.85);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.access-hint code {
+  font-size: 10px;
+  word-break: break-all;
 }
 
 @keyframes rise {

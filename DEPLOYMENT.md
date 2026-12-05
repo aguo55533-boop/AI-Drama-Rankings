@@ -28,17 +28,31 @@ Vercel Serverless **没有持久可写磁盘**。因此：
 https://github.com/aguo55533-boop/AI-Drama-Rankings
 ```
 
-生产分支：`main`
+生产分支：`main`（已与本地同步：`1feec59`）
 
-> 注意：若仓库为 Public，榜单 JSON 与封面会公开可见。抓取 Cookie 只放在 GitHub Secrets，切勿写入代码。
+> 当前仓库为 **Public**。榜单 JSON 与封面会公开可见。建议改为 Private。抓取 Cookie 只放在 GitHub Secrets，切勿写入代码。
 
 ## Vercel 正式访问地址
 
-（首次 Production 部署并绑定域名后填写；**不要**使用 Preview Deployment URL）
+默认分配域名：
 
 ```
-https://<YOUR_PRODUCTION_DOMAIN>
+https://ai-drama-rankings.vercel.app
 ```
+
+### 国内手机打不开（必做）
+
+`*.vercel.app` 在中国大陆手机网络 / 微信里**经常被 DNS 污染或拦截**，这不是页面代码问题。要让手机稳定打开，必须绑定**自己的域名**：
+
+1. 购买任意可备案或海外域名（如 `.com`）
+2. Vercel 项目 → **Settings → Domains** → Add：例如 `rank.yourdomain.com`
+3. 在域名 DNS 添加 CNAME：
+   - 主机记录：`rank`（或你选的子域）
+   - 目标：`cname-china.vercel-dns.com`（国内优化；也可用 `cname.vercel-dns.com`）
+4. 等 DNS 生效后，用新域名在手机浏览器打开，并更新本文件中的正式地址
+5. 若在微信内使用，还需在微信公众平台配置「业务域名」并上传校验文件到 `public/`
+
+正式对外请只宣传自定义域名，不要再发 `vercel.app` 链接。
 
 ---
 

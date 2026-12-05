@@ -215,7 +215,9 @@ async function boot() {
     await loadStatus();
   } catch (err) {
     console.error(err);
-    showFatal("页面加载失败，请检查网络后刷新。若在微信中打开，可点右上角用浏览器打开。");
+    showFatal(
+      "页面加载失败。国内手机访问 *.vercel.app 常被拦截，请改用已绑定的自定义域名；微信内可点右上角「在浏览器打开」后重试。",
+    );
   }
 }
 
