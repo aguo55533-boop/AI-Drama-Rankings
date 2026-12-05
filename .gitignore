@@ -1,18 +1,25 @@
 # dependencies
 node_modules/
 
-# secrets & local auth
+# secrets & local auth (never commit)
 .env
 .env.*
 !.env.example
 .auth/
+**/*secret*
+**/*credential*
+**/cookies*.json
+**/storage-state.json
 
 # OS / editor
 .DS_Store
+Thumbs.db
 .idea/
 .vscode/
+*.swp
 *.log
 npm-debug.log*
+yarn-error.log*
 
 # Vercel
 .vercel/
@@ -20,7 +27,8 @@ npm-debug.log*
 # local tooling binaries
 .tools/
 
-# local scheduler logs
+# local scheduler / launchd
+launchd/
 data/cron-*.log
 
 # temp scrape artifacts

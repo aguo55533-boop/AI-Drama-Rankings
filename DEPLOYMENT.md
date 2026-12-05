@@ -1,35 +1,40 @@
-# NG海外风向标 · 部署文档
+# NG海外风向标 · 部署说明
 
 ## 项目技术架构
 
 | 层级 | 技术 |
 | --- | --- |
 | 前端 | 原生 HTML / CSS / JS（`public/`） |
-| 后端 | Express 5（`app.mjs`），本地 `server.mjs`，云端 `api/index.mjs` |
-| 数据 | 文件型：`data/latest.json` + `data/covers/` + `data/fetch-status.json` |
-| 定时抓取 | GitHub Actions（北京时间 07:00） |
-| 托管 | GitHub 私有仓库 + Vercel Production |
+| 后端 | Express 5（`app.mjs`）；本地 `server.mjs`；云端 `api/index.mjs` |
+| 数据 | 文件型：`data/latest.json`、`data/covers/`、`data/fetch-status.json`、`data/history/` |
+| 定时抓取 | GitHub Actions（北京时间每天 07:00） |
+| 托管 | GitHub + Vercel Production Domain |
 
-### 为何这样设计
+### 云端数据策略
 
-- Vercel Serverless **无持久本地磁盘**，不能依赖运行时写入 `data/`。
-- 因此采用：**Actions 抓取 → 提交 data/ → Vercel 自动部署只读数据**。
-- 重新部署不会丢榜单（数据在 Git 中）。
-- 抓取凭证只存在 GitHub Secrets，不进入前端与仓库明文。
+Vercel Serverless **没有持久可写磁盘**。因此：
+
+1. 榜单与封面保存在 Git 仓库的 `data/` 中  
+2. GitHub Actions 每日抓取后提交 `data/`  
+3. Vercel 随 `main` 自动部署，线上只读这些文件  
+
+重新部署不会丢数据（数据在 Git 历史中）。
 
 ---
 
 ## GitHub 仓库地址
 
-（首次推送后填写）
+```
+https://github.com/aguo55533-boop/AI-Drama-Rankings
+```
 
-```
-https://github.com/<YOUR_ORG_OR_USER>/ng-overseas-drama-board
-```
+生产分支：`main`
+
+> 注意：若仓库为 Public，榜单 JSON 与封面会公开可见。抓取 Cookie 只放在 GitHub Secrets，切勿写入代码。
 
 ## Vercel 正式访问地址
 
-（绑定 Production Domain 后填写，**不要**使用 `*.vercel.app` 临时 Preview URL）
+（首次 Production 部署并绑定域名后填写；**不要**使用 Preview Deployment URL）
 
 ```
 https://<YOUR_PRODUCTION_DOMAIN>
@@ -39,173 +44,122 @@ https://<YOUR_PRODUCTION_DOMAIN>
 
 ## 首次部署流程
 
-### 1. 准备 GitHub 私有仓库
+### A. 推送代码到 GitHub
+
+本地已初始化 Git，远程应指向：
 
 ```bash
 cd "/Users/guo/Documents/cursor/创作sop"
-git init
-git add .
-git commit -m "chore: initial commit for NG海外风向标"
-gh repo create ng-overseas-drama-board --private --source=. --remote=origin --push
+git remote -v
+# origin  https://github.com/aguo55533-boop/AI-Drama-Rankings.git
+
+git push -u origin main
 ```
 
-若尚未登录 GitHub CLI：
+若提示登录，按 GitHub 指引完成浏览器授权或 Personal Access Token。
 
-```bash
-brew install gh
-gh auth login
-```
+### B. 配置抓取密钥
 
-### 2. 配置抓取密钥
-
-在 GitHub 仓库 → **Settings → Secrets and variables → Actions** 新增：
+仓库 → **Settings → Secrets and variables → Actions** → New repository secret：
 
 | Name | Value |
 | --- | --- |
 | `JUCHAICHAI_COOKIE` | 剧拆拆登录 Cookie（含 `__Secure-authjs.session-token`） |
 
-获取方式：浏览器登录 [剧拆拆海外风向标](https://www.juchaichai.com/drama-trends) → DevTools → Application → Cookies → 复制相关 Cookie。
+### C. 连接 Vercel
 
-### 3. 连接 Vercel
+1. 打开 [vercel.com](https://vercel.com) ，用 GitHub 登录并授权  
+2. **Add New Project** → Import `aguo55533-boop/AI-Drama-Rankings`  
+3. Framework Preset：**Other**  
+4. Install Command：`npm ci`（已在 `vercel.json`）  
+5. Deploy  
+6. **Settings → Domains**：确认 Production Domain，作为唯一正式访问地址  
 
-1. 打开 [vercel.com](https://vercel.com) 并登录（可用 GitHub 授权）。
-2. **Add New Project** → Import 该私有仓库。
-3. Framework Preset 选 **Other**。
-4. 保持默认 Root Directory。
-5. 点击 Deploy。
-6. 部署成功后进入 **Project → Settings → Domains**：
-   - 使用固定 Production Domain（可继续用 Vercel 分配的正式生产域名，或绑定自定义域名）。
-   - **正式对外只使用 Production Domain**，不要把 Preview Deployment URL 当正式地址。
+### D. 验证自动部署与定时抓取
 
-### 4. 验证自动部署
-
-```bash
-# 任意小改动推送到 main
-git commit --allow-empty -m "chore: trigger vercel production deploy"
-git push origin main
-```
-
-在 Vercel Dashboard 确认 **Production** 部署成功，并用 Production Domain 访问。
-
-### 5. 验证每日抓取
-
-- 打开 GitHub → Actions → **Daily Drama Trends Fetch** → **Run workflow** 手动跑一次。
-- 成功后应出现新的 data commit，并触发 Vercel Production 重新部署。
+- 推送 `main` 后，Vercel Production 应自动更新，正式域名不变  
+- GitHub → Actions → **Daily Drama Trends Fetch** → Run workflow（可先手动跑一次）
 
 ---
 
 ## 后续更新流程
 
-### 更新网站代码 / UI
-
 ```bash
 git checkout main
-# 修改代码
+# 修改代码或数据
 git add .
 git commit -m "feat: ..."
 git push origin main
 ```
 
-Vercel 会自动 Production 部署，**正式域名不变**。
+Vercel 自动部署到 Production Domain。
 
-### 手动刷新榜单数据
+手动刷新榜单：
 
 ```bash
-# 本地
 export JUCHAICHAI_COOKIE='...'
 npm run fetch
 git add data
-git commit -m "chore: manual ranking refresh"
+git commit -m "chore: refresh rankings"
 git push origin main
 ```
 
-或在 GitHub Actions 中手动 **Run workflow**。
-
 ---
 
-## 环境变量配置
+## 环境变量
 
-### 本地（`.env`，勿提交）
+### 本地 `.env`（勿提交）
 
 见 `.env.example`。
 
-### GitHub Actions
+### GitHub Actions Secrets
 
 | Secret | 用途 |
 | --- | --- |
-| `JUCHAICHAI_COOKIE` | 抓取剧拆拆榜单 API + 封面 |
+| `JUCHAICHAI_COOKIE` | 每日抓取剧拆拆榜单与封面 |
 
 ### Vercel
 
-当前生产读取**部署包内静态 data/**，一般**不需要**在 Vercel 配置抓取 Cookie。  
-若未来改为线上即时抓取，再在 Vercel Environment Variables（Production）中添加同名变量。
+当前生产读取部署包内 `data/`，一般无需在 Vercel 配置抓取 Cookie。
 
 ---
 
 ## 数据备份与恢复
 
-### 备份
+- **主备份**：Git 历史中的 `data/`  
+- **打包备份**：`tar -czf backup-$(date +%F).tar.gz data/`  
+- **恢复**：`git checkout <commit> -- data/` 后推送 `main`
 
-- Git 历史即主备份：`data/latest.json`、`data/covers/`、`data/history/`、`data/fetch-status.json`。
-- 额外备份：
+---
+
+## 版本回滚
+
+### Vercel
+
+Deployments → 选择历史成功 Production → **Promote to Production**（域名不变）
+
+### Git
 
 ```bash
-tar -czf ng-drama-data-$(date +%F).tar.gz data/
-```
-
-### 恢复
-
-```bash
-# 从某次 commit 恢复 data
-git checkout <commit_sha> -- data/
-git commit -m "chore: restore ranking data"
+git revert <bad_commit>
 git push origin main
 ```
 
 ---
 
-## 版本回滚方法
+## 常见错误
 
-### 回滚网站代码（Vercel）
-
-1. Vercel → Project → **Deployments**
-2. 找到上一个成功的 **Production** 部署
-3. **⋯ → Promote to Production**
-
-正式域名不变。
-
-### 回滚 Git
-
-```bash
-git revert <bad_commit_sha>
-git push origin main
-```
-
-或：
-
-```bash
-git reset --hard <good_sha>   # 慎用：改写历史，需确认后再 force push
-git push --force-with-lease origin main
-```
+| 现象 | 处理 |
+| --- | --- |
+| push 认证失败 | `gh auth login` 或配置 HTTPS PAT / SSH key |
+| Actions 提示缺少凭证 / 401 | 更新 `JUCHAICHAI_COOKIE` Secret |
+| 线上封面 404 | 确认 `data/covers` 已推送；检查 `vercel.json` 的 `includeFiles` |
+| 误用 Preview URL | 只使用 Production Domain |
 
 ---
 
-## 常见错误及解决方案
+## 安全
 
-| 现象 | 原因 | 处理 |
-| --- | --- | --- |
-| Actions 抓取失败 `缺少登录凭证` | 未配置 `JUCHAICHAI_COOKIE` | 在仓库 Secrets 添加 |
-| Actions 401 / 请先登录 | Cookie 过期 | 重新登录剧拆拆并更新 Secret |
-| 线上封面 404 | covers 未提交或 includeFiles 未生效 | 确认 `data/covers` 在仓库；检查 `vercel.json` → `includeFiles` |
-| 本地 `npm start` 正常但 Vercel 空白 | rewrite / 入口错误 | 确认 `api/index.mjs` 存在且 `vercel.json` rewrite 到 `/api` |
-| Preview URL 能开、正式域名不行 | 看错部署环境 | 只使用 Production Domain；在 Domains 绑定正式域名 |
-| Playwright 安装失败 | 仅登录脚本需要 | 日常抓取用 Cookie，不必强制装浏览器；`playwright` 为 optional |
-
----
-
-## 安全注意
-
-- 禁止把 Cookie / Token 写入前端或提交到 Git。
-- `.auth/`、`.env` 已在 `.gitignore`。
-- 仓库保持 **Private**。
-- 正式访问仅使用 **Production Domain**。
+- 不提交 `.env`、`.auth/`、Cookie、Token  
+- 建议仓库设为 **Private**（尤其含业务数据时）  
+- 正式访问仅使用固定 Production Domain  

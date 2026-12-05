@@ -11,7 +11,8 @@
     "start": "node server.mjs",
     "schedule:install": "node scripts/install-schedule.mjs",
     "schedule:uninstall": "node scripts/uninstall-schedule.mjs",
-    "check": "node --check app.mjs && node --check server.mjs && node --check api/index.mjs && node --check scripts/fetch.mjs"
+    "check": "node --check app.mjs && node --check server.mjs && node --check api/index.mjs && node --check scripts/fetch.mjs",
+    "build": "npm run check"
   },
   "engines": {
     "node": ">=18"
