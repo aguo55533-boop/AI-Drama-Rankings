@@ -17,6 +17,9 @@ npm-debug.log*
 # Vercel
 .vercel/
 
+# local tooling binaries
+.tools/
+
 # local scheduler logs
 data/cron-*.log
 
