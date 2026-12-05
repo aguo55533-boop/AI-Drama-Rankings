@@ -35,7 +35,7 @@ https://github.com/aguo55533-boop/AI-Drama-Rankings
 ## Netlify 正式访问地址（推荐）
 
 ```
-https://<YOUR_SITE>.netlify.app
+https://ai-drama-rankings.netlify.app
 ```
 
 ### 首次部署 Netlify
