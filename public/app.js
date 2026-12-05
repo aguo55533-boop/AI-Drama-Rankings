@@ -58,12 +58,23 @@ async function fetchJson(url) {
   return res.json();
 }
 
+function scrollActivePlatformIntoView() {
+  const active = platformNav.querySelector(".platform-btn.is-active");
+  if (!active || typeof active.scrollIntoView !== "function") return;
+  active.scrollIntoView({
+    behavior: "smooth",
+    inline: "center",
+    block: "nearest",
+  });
+}
+
 function renderPlatformNav() {
   platformNav.innerHTML = "";
   platforms.forEach((p) => {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "platform-btn" + (p.id === currentPlatform ? " is-active" : "");
+    btn.dataset.platform = p.id;
     btn.innerHTML = `${p.name}<span class="count">${p.itemCount ?? 0}</span>`;
     btn.addEventListener("click", () => {
       if (currentPlatform === p.id) return;
@@ -79,6 +90,7 @@ function renderPlatformNav() {
     });
     platformNav.appendChild(btn);
   });
+  requestAnimationFrame(scrollActivePlatformIntoView);
 }
 
 function renderList(items) {
