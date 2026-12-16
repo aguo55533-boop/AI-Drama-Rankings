@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-15T00:00:36.867Z",
-  "syncedAt": "2026-12-14T22:00:23.038Z",
+  "fetchedAt": "2026-12-16T00:05:05.974Z",
+  "syncedAt": "2026-12-15T22:00:06.401Z",
   "category": "popular",
   "scope": "current",
   "language": "en",
@@ -17,28 +17,28 @@
       "name": "DramaBox",
       "language": "en",
       "itemCount": 20,
-      "syncedAt": "2026-12-14T22:00:23.038Z"
+      "syncedAt": "2026-12-15T22:00:06.401Z"
     },
     {
       "id": "netshort",
       "name": "NetShort",
       "language": "en",
       "itemCount": 20,
-      "syncedAt": "2026-12-14T22:00:23.038Z"
+      "syncedAt": "2026-12-15T22:00:06.401Z"
     },
     {
       "id": "dramawave",
       "name": "DramaWave",
       "language": "en",
       "itemCount": 20,
-      "syncedAt": "2026-12-14T22:00:23.038Z"
+      "syncedAt": "2026-12-15T22:00:06.401Z"
     },
     {
       "id": "goodshort",
       "name": "GoodShort",
       "language": "en",
       "itemCount": 20,
-      "syncedAt": "2026-12-14T22:00:23.038Z"
+      "syncedAt": "2026-12-15T22:00:06.401Z"
     },
     {
       "id": "shortmax",
@@ -80,7 +80,7 @@
       "name": "FlickReels",
       "language": "en",
       "itemCount": 12,
-      "syncedAt": "2026-12-14T22:00:23.038Z"
+      "syncedAt": "2026-12-15T22:00:06.401Z"
     },
     {
       "id": "vigloo",
@@ -110,7 +110,7 @@
       "platformName": "ReelShort",
       "language": "en",
       "syncedAt": "2026-12-13T22:00:20.480Z",
-      "delayed": false,
+      "delayed": true,
       "total": 10,
       "itemCount": 10,
       "tags": [
@@ -125,8 +125,10 @@
         "Whirlwind Romance",
         "Workplace",
         "复仇",
+        "旋风 romance",
         "神话",
-        "职场"
+        "职场",
+        "身份反转"
       ],
       "items": [
         {
@@ -187,20 +189,22 @@
           "sourceId": "6b0624e00c00165b620e4279",
           "position": 3,
           "title": "The Dragon King's Hidden Heir",
-          "titleZh": "",
+          "titleZh": "龙王的隐藏继承人",
           "tagsEn": [
             "Identity Twist"
           ],
-          "tagsZh": [],
-          "tagLabel": "Identity Twist",
+          "tagsZh": [
+            "身份反转"
+          ],
+          "tagLabel": "Identity Twist · 身份反转",
           "episodes": 56,
           "metric": {
             "kind": "views",
             "value": "4567678"
           },
-          "shortSynopsis": "",
+          "shortSynopsis": "受辱蓝龙通过试炼，却发现传家物属于真龙王。",
           "synopsisEn": "Ryan, a lowly blue dragon, was bullied all his life until high-born Selene chooses his as champion of Silver House. Now, he faces the trial of Crownfire... and is shocked when the flames recognize his heirloom as the only relic of the real Dragon King!",
-          "synopsisZh": "",
+          "synopsisZh": "瑞恩是一只地位低微的蓝龙，从小饱受欺凌，直到高贵的塞勒涅选中他，成为银月殿的冠军。如今，他必须接受王冠之火的试炼，并震惊地发现，火焰认出了他的传家之物——那竟是真正龙王留下的唯一遗物！",
           "coverUrl": "/api/drama-trends/cover/reelshort/6b0624e00c00165b620e4279?language=en",
           "localCoverUrl": "/data/covers/reelshort-6b0624e00c00165b620e4279.webp",
           "language": "en",
@@ -336,20 +340,22 @@
           "sourceId": "6b0d1e8cae11eccfb805a4be",
           "position": 9,
           "title": "Safe In The King's Arms",
-          "titleZh": "",
+          "titleZh": "安藏在国王的怀抱中",
           "tagsEn": [
             "Whirlwind Romance"
           ],
-          "tagsZh": [],
-          "tagLabel": "Whirlwind Romance",
+          "tagsZh": [
+            "旋风 romance"
+          ],
+          "tagLabel": "Whirlwind Romance · 旋风 romance",
           "episodes": 52,
           "metric": {
             "kind": "views",
             "value": "4939762"
           },
-          "shortSynopsis": "",
+          "shortSynopsis": "受尽欺凌的单亲妈妈接受暴雨中的求婚，与轮椅上的前篮球冠军开始新生活。",
           "synopsisEn": "Atlanta warehouse worker Jas Carter is a single mom who has finally had enough. After her baby daddy's family makes her feverish seven-year-old daughter Nia kneel in the cold and then throw them out into the rain, Jas walks away for good. Her next stop is a rain-soaked proposal from Isaiah \"King\" Kingsley, the NBA champion and Finals MVP turned CEO, now in a wheelchair after a car crash. She once caught him as he fell.",
-          "synopsisZh": "",
+          "synopsisZh": "亚特兰大的仓库工人贾丝·卡特是一位单亲妈妈，终于受够了一切。宝宝父亲的家人让她的女儿妮娅——一个正在发高烧的七岁女孩——在寒风中跪下，随后又把他们赶进雨里。贾丝决定永远离开。下一站，她收到暴雨中的求婚。求婚者是艾赛亚·“国王”·金斯利，他曾是NBA冠军和总决赛最有价值球员，如今担任首席执行官，并因车祸坐在轮椅上。贾丝曾在艾赛亚跌倒时扶住过他。",
           "coverUrl": "/api/drama-trends/cover/reelshort/6b0d1e8cae11eccfb805a4be?language=en",
           "localCoverUrl": "/data/covers/reelshort-6b0d1e8cae11eccfb805a4be.webp",
           "language": "en",
@@ -385,7 +391,7 @@
       "platform": "dramabox",
       "platformName": "DramaBox",
       "language": "en",
-      "syncedAt": "2026-12-14T22:00:23.038Z",
+      "syncedAt": "2026-12-15T22:00:06.401Z",
       "delayed": false,
       "total": 21,
       "itemCount": 20,
@@ -504,7 +510,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000022006?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000022006.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -541,7 +547,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000022007?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000022007.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -578,7 +584,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000021406?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000021406.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -615,7 +621,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000021162?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000021162.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -652,7 +658,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000022005?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000022005.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -685,7 +691,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/41000121776?language=en",
           "localCoverUrl": "/data/covers/dramabox-41000121776.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -722,7 +728,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000025718?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000025718.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -759,7 +765,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000025982?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000025982.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -782,7 +788,7 @@
           "coverUrl": null,
           "localCoverUrl": null,
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -819,7 +825,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000025248?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000025248.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -842,7 +848,7 @@
           "coverUrl": null,
           "localCoverUrl": null,
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -865,7 +871,7 @@
           "coverUrl": null,
           "localCoverUrl": null,
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -902,7 +908,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000023981?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000023981.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -925,7 +931,7 @@
           "coverUrl": null,
           "localCoverUrl": null,
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -948,7 +954,7 @@
           "coverUrl": null,
           "localCoverUrl": null,
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -985,7 +991,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000013481?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000013481.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -1022,7 +1028,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000013483?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000013483.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -1057,7 +1063,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000012863?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000012863.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -1092,7 +1098,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000010883?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000010883.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramabox",
@@ -1129,7 +1135,7 @@
           "coverUrl": "/api/drama-trends/cover/dramabox/42000009996?language=en",
           "localCoverUrl": "/data/covers/dramabox-42000009996.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         }
       ]
     },
@@ -1137,7 +1143,7 @@
       "platform": "netshort",
       "platformName": "NetShort",
       "language": "en",
-      "syncedAt": "2026-12-14T22:00:23.038Z",
+      "syncedAt": "2026-12-15T22:00:06.401Z",
       "delayed": false,
       "total": 36,
       "itemCount": 20,
@@ -1161,7 +1167,7 @@
           "coverUrl": "/api/drama-trends/cover/netshort/2127656815751077890?language=en",
           "localCoverUrl": "/data/covers/netshort-2127656815751077890.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "netshort",
@@ -1181,93 +1187,13 @@
           "coverUrl": "/api/drama-trends/cover/netshort/2120798873333207041?language=en",
           "localCoverUrl": "/data/covers/netshort-2120798873333207041.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
-        },
-        {
-          "platform": "netshort",
-          "platformName": "NetShort",
-          "sourceId": "2128013828045725698",
-          "position": 3,
-          "title": "The Hockey Star They Bet Against",
-          "titleZh": "他们赌输的冰球明星",
-          "tagsEn": [],
-          "tagsZh": [],
-          "tagLabel": "",
-          "episodes": 35,
-          "metric": null,
-          "shortSynopsis": "遭陷害的冰球天才减重归来，逆袭并赢得女继承人。",
-          "synopsisEn": "Framed by his jealous half-brother, hockey prodigy Eric becomes a lonely 240-pound outcast. His online girlfriend uses and mocks him in a party bet; only cold heiress Aurora bets thirty million he will show. After losing 110 pounds, he returns, exposes the bullies, wins captain, beats his betrayers, and wins Aurora, the girl he saved as a child.",
-          "synopsisZh": "冰球天才埃里克遭嫉妒的同父异母兄弟陷害，成为孤独而臃肿的弃儿。网友女友在派对赌局中利用并嘲笑他，唯有冷傲的女继承人奥罗拉押下三千万美元，赌他会登场。减重110磅后，埃里克归来，揭露霸凌者，赢得队长之位，击败所有背叛者，并最终收获儿时曾被他救下的奥罗拉。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2128013828045725698?language=en",
-          "localCoverUrl": "/data/covers/netshort-2128013828045725698.webp",
-          "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
-        },
-        {
-          "platform": "netshort",
-          "platformName": "NetShort",
-          "sourceId": "2120072917177540609",
-          "position": 4,
-          "title": "Desperate House Dad: The Diamond in Disguise",
-          "titleZh": "《走投无路的家庭主夫：隐藏的钻石》",
-          "tagsEn": [],
-          "tagsZh": [],
-          "tagLabel": "",
-          "episodes": 35,
-          "metric": null,
-          "shortSynopsis": "亿万富翁主夫遭妻子抛弃后回归商业帝国，并展开离婚反击。",
-          "synopsisEn": "Hidden billionaire Evan spent five years as a househusband. But when his wife leaves him at the airport to upgrade her work husband to first class, he's done. He returns to his $100B empire, cancels her $50M investment, and files for divorce. Now she watches her life collapse-too late to know the freeloader she mocked is Wall Street royalty.",
-          "synopsisZh": "隐藏身份的亿万富翁伊万当了五年的家庭主夫。然而，妻子在机场抛下他 upgraded 他的工作丈夫升舱后，他彻底受够了。他回到价值1000亿美元的帝国，撤回了妻子5000万美元的投资，并提出离婚。如今，她眼看自己的人生崩塌，却为时已晚，始终不知道那个被她嘲讽的吃软饭者竟是华尔街的顶级人物。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2120072917177540609?language=en",
-          "localCoverUrl": "/data/covers/netshort-2120072917177540609.webp",
-          "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
-        },
-        {
-          "platform": "netshort",
-          "platformName": "NetShort",
-          "sourceId": "2126133005213601794",
-          "position": 5,
-          "title": "Back to 1933: The Dust Bowl Provider",
-          "titleZh": "回到1933：尘暴供给者",
-          "tagsEn": [],
-          "tagsZh": [],
-          "tagLabel": "",
-          "episodes": 36,
-          "metric": null,
-          "shortSynopsis": "现代农学学生进入1933年，用跨越时空的方式拯救饥荒中的小镇。",
-          "synopsisEn": "1933 Dust Bowl: a 300-pound gambling son-in-law steals the family's last seed corn and runs off with a widow. In the novel he dies; his son starves. A modern agronomy student wakes in his body with a coyote system shuttling him between 1933 and 2026. He hauls food across time, sheds 300 pounds and saves the whole town.",
-          "synopsisZh": "1933年，尘暴肆虐，一个体重300磅的赌徒女婿偷走全家最后的种子玉米，还带着一个寡妇私奔。小说中，他在逃亡途中死去，儿子也因饥荒饿死。一名现代农学学生醒来后，发现自己进入了他的身体，并被一套郊狼系统在1933年与2026年之间来回传送。他跨越时空运送食物，减重300磅，最终拯救了整座小镇。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2126133005213601794?language=en",
-          "localCoverUrl": "/data/covers/netshort-2126133005213601794.webp",
-          "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
-        },
-        {
-          "platform": "netshort",
-          "platformName": "NetShort",
-          "sourceId": "2124353454794936321",
-          "position": 6,
-          "title": "Invincible Werewolf: The Gorgeous CEO's Bodyguard",
-          "titleZh": "无敌狼人：绝世美女总裁的保镖",
-          "tagsEn": [],
-          "tagsZh": [],
-          "tagLabel": "",
-          "episodes": 37,
-          "metric": null,
-          "shortSynopsis": "强大狼人保镖显露非凡实力，身世之谜也随之浮出水面",
-          "synopsisEn": "Selena, an ice-cold werewolf heiress, hires a greedy rogue for a million a month. He catches silver bullets and beats 12 wolves without shifting. Even elite wolves fear him! As she and her best friend fall for him, a woman in a luxury car calls him “brother,” revealing his shocking origins.",
-          "synopsisZh": "冰雪般冷漠的狼人千金塞琳娜，以每月一百万的高价雇用了一个贪婪的流浪者。他能徒手接住银弹，不变身便能击败十二只狼人，就连精英狼人也畏惧他！当塞琳娜和她的好闺蜜都爱上他时，一辆豪华轿车里的女人却叫他“哥哥”，揭示出他惊人的身世。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2124353454794936321?language=en",
-          "localCoverUrl": "/data/covers/netshort-2124353454794936321.webp",
-          "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "netshort",
           "platformName": "NetShort",
           "sourceId": "2127706265303441410",
-          "position": 7,
+          "position": 3,
           "title": "My Soul in Her Shadows",
           "titleZh": "我的灵魂寄于她的影中",
           "tagsEn": [],
@@ -1281,27 +1207,107 @@
           "coverUrl": "/api/drama-trends/cover/netshort/2127706265303441410?language=en",
           "localCoverUrl": "/data/covers/netshort-2127706265303441410.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "netshort",
           "platformName": "NetShort",
-          "sourceId": "2123689539442376705",
-          "position": 8,
-          "title": "They Can’t Mess with This Mom",
-          "titleZh": "他们惹不起这位妈妈",
+          "sourceId": "2126133005213601794",
+          "position": 4,
+          "title": "Back to 1933: The Dust Bowl Provider",
+          "titleZh": "回到1933：尘暴供给者",
           "tagsEn": [],
           "tagsZh": [],
           "tagLabel": "",
-          "episodes": 39,
+          "episodes": 36,
           "metric": null,
-          "shortSynopsis": "女律师遭航空公司诬陷，凭证据为单亲母亲和孩子讨回公道",
-          "synopsisEn": "Her valid ticket got her baby snatched. Forced off for a privileged member, the airline paid to call her a child-using scammer. Unknown to them, she is a top aviation litigator giants fear, her husband the NAA chief who can ground them. Declining his help, she uses 48 pieces of evidence to win justice beyond money for every solo mother and child.",
-          "synopsisZh": "因为持有有效机票，她的孩子却被人抢走；她被迫给尊贵旅客让座，航空公司还花钱散布她利用孩子实施诈骗的消息。航空公司不知道，她正是令业界巨头都忌惮的顶级航空诉讼律师，而她的丈夫是能让航空巨头停飞的航管局负责人。她拒绝丈夫相助，凭借48份证据讨回公道，不仅为自己，也让每一位独自抚养孩子的母亲与孩子获得无法用金钱衡量的正义。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2123689539442376705?language=en",
-          "localCoverUrl": "/data/covers/netshort-2123689539442376705.webp",
+          "shortSynopsis": "现代农学学生进入1933年，用跨越时空的方式拯救饥荒中的小镇。",
+          "synopsisEn": "1933 Dust Bowl: a 300-pound gambling son-in-law steals the family's last seed corn and runs off with a widow. In the novel he dies; his son starves. A modern agronomy student wakes in his body with a coyote system shuttling him between 1933 and 2026. He hauls food across time, sheds 300 pounds and saves the whole town.",
+          "synopsisZh": "1933年，尘暴肆虐，一个体重300磅的赌徒女婿偷走全家最后的种子玉米，还带着一个寡妇私奔。小说中，他在逃亡途中死去，儿子也因饥荒饿死。一名现代农学学生醒来后，发现自己进入了他的身体，并被一套郊狼系统在1933年与2026年之间来回传送。他跨越时空运送食物，减重300磅，最终拯救了整座小镇。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2126133005213601794?language=en",
+          "localCoverUrl": "/data/covers/netshort-2126133005213601794.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
+        },
+        {
+          "platform": "netshort",
+          "platformName": "NetShort",
+          "sourceId": "2130565006267879426",
+          "position": 5,
+          "title": "Saved by My Billionaire Stepmother",
+          "titleZh": "被豪门继母拯救",
+          "tagsEn": [],
+          "tagsZh": [],
+          "tagLabel": "",
+          "episodes": 35,
+          "metric": null,
+          "shortSynopsis": "怀孕女继承人收留受虐继子，揭穿冒牌身份并赢得监护权",
+          "synopsisEn": "Pregnant heiress Evelyn takes in abused 13-year-old Ethan, her husband's son, on Thanksgiving. Megan claims stepfather Victor is company president; Evelyn recognizes her father's former driver, and the chairman exposes the lie. Court grants Evelyn and Daniel full custody. Years later Ethan buys her a garden house; Megan is shut down by law.",
+          "synopsisZh": "怀孕的女继承人伊芙琳在感恩节收留了遭受虐待的13岁男孩伊森——伊森是丈夫与前妻所生的儿子。梅根声称继父维克托是公司总裁，伊芙琳却认出他是自己父亲曾经的司机，董事长也揭穿了这个谎言。法院判给伊芙琳和丹尼尔完全监护权。多年后，伊森为她买下一座花园小屋；梅根则因违法遭到追究。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2130565006267879426?language=en",
+          "localCoverUrl": "/data/covers/netshort-2130565006267879426.webp",
+          "language": "en",
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
+        },
+        {
+          "platform": "netshort",
+          "platformName": "NetShort",
+          "sourceId": "2122121226592362497",
+          "position": 6,
+          "title": "The Last Boy Who Remembers the Gods",
+          "titleZh": "最后一位记得众神的人",
+          "tagsEn": [],
+          "tagsZh": [],
+          "tagLabel": "",
+          "episodes": 40,
+          "metric": null,
+          "shortSynopsis": "记得众神的伊van转生异界，唤醒诸神终结地球的败局。",
+          "synopsisEn": "In 3000 AD, Earth has forgotten its gods. Civilizations summon gods to battle—winners blessed, losers enslaved. Earth has lost six in a row. Ivan, reborn in a dying child's body, remembers every god. He awakens Poseidon, Zeus, Odin and Pangu, crushing every foe. Earth wins, slavery ends, his cancer cured. A Storyteller arrives, wagering stories.",
+          "synopsisZh": "公元3000年，地球已经遗忘众神。各个文明召唤神明彼此征战，胜者受到祝福，败者沦为奴隶。地球已经连续输掉六场。伊万转生在一个垂死孩子的身体里，却记得所有神明。他唤醒波塞冬、宙斯、奥丁和盘古，击溃每一个敌人。地球最终获胜，奴隶制终结，他的癌症也得到治愈。一位说书人降临，以故事为赌注。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2122121226592362497?language=en",
+          "localCoverUrl": "/data/covers/netshort-2122121226592362497.webp",
+          "language": "en",
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
+        },
+        {
+          "platform": "netshort",
+          "platformName": "NetShort",
+          "sourceId": "2130189790399840258",
+          "position": 7,
+          "title": "My Broke Groom Is a Billionaire",
+          "titleZh": "我的穷新郎竟是亿万富豪",
+          "tagsEn": [],
+          "tagsZh": [],
+          "tagLabel": "",
+          "episodes": 60,
+          "metric": null,
+          "shortSynopsis": "女佣被迫嫁给伪装穷人的亿万富豪，在姐姐婚礼上迎来逆转。",
+          "synopsisEn": "Billionaire CEO Ethan poses as broke, $1M in debt in Montana, to honor his grandpa’s vow. Miller’s younger daughter rejects him, so her dad forces Hannah, treated like a maid, to marry him. Hannah gives him her late mom’s guitar to cover debt and heating bills. At her sister’s Christmas wedding, the town mocks her—until luxury cars, helicopters and tycoons descend on the church. The Millers’ schemes crumble; her brother-in-law frames Ethan, only to see him revealed as Sterling Group CEO.",
+          "synopsisZh": "亿万富豪首席执行官伊森为履行对祖父的承诺，在蒙大拿州伪装成身负100万美元债务的穷人。米勒家的小女儿拒绝他，于是父亲逼迫身份如女佣的汉娜嫁给他。汉娜把已故母亲留下的吉他交给他，用于偿还债务和取暖费。在姐姐的圣诞婚礼上，全镇都嘲笑她，直到豪车、直升机和商界巨头齐聚教堂。米勒家的阴谋土崩瓦解，她的姐夫还想陷害伊森，却亲眼见证他被揭穿为斯特林集团首席执行官。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2130189790399840258?language=en",
+          "localCoverUrl": "/data/covers/netshort-2130189790399840258.webp",
+          "language": "en",
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
+        },
+        {
+          "platform": "netshort",
+          "platformName": "NetShort",
+          "sourceId": "2124640022571061250",
+          "position": 8,
+          "title": "The Ticket",
+          "titleZh": "那张罚单",
+          "tagsEn": [],
+          "tagsZh": [],
+          "tagLabel": "",
+          "episodes": 40,
+          "metric": null,
+          "shortSynopsis": "好人汉克遭举报受罚，邻里在风暴面前必须选择立场",
+          "synopsisEn": "Hank hauled his neighbors melons for ten years and put a law student through school. Then she reports him for burning stalks: a two-thousand-dollar fine. She reports his truck, his pipe, the ticket he never knew existed. He is cuffed before the kids he cuts hair for and stops helping. When a storm traps her grandmother, the town must pick a side.",
+          "synopsisZh": "汉克为邻居运了十年西瓜，还资助一名法学院学生完成学业。可她却举报他焚烧作物秸秆，让他面临两千美元的罚款。她举报他的卡车、他的烟斗，以及那张他从来不知道存在的罚单。他被戴上手铐，当着那些由他理发的孩子们的面停止了互助。当风暴困住她的祖母时，全镇必须选边站。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2124640022571061250?language=en",
+          "localCoverUrl": "/data/covers/netshort-2124640022571061250.webp",
+          "language": "en",
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "netshort",
@@ -1321,33 +1327,13 @@
           "coverUrl": "/api/drama-trends/cover/netshort/2127284172560183298?language=en",
           "localCoverUrl": "/data/covers/netshort-2127284172560183298.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
-        },
-        {
-          "platform": "netshort",
-          "platformName": "NetShort",
-          "sourceId": "2130966518702161921",
-          "position": 10,
-          "title": "They Bet I’d Survive the Fall",
-          "titleZh": "他们打赌我会坠崖后幸存",
-          "tagsEn": [],
-          "tagsZh": [],
-          "tagLabel": "",
-          "episodes": 34,
-          "metric": null,
-          "shortSynopsis": "遭至亲背叛坠崖生还，十年后成为富豪榜前列",
-          "synopsisEn": "For her sister's birthday, she joins fiance, brother and childhood friend on a 600m tower climb. At the top they cut her rope and push her off. She survives, exposes them, voids the engagement. Abducted again to force a false confession, she cuts them off and leaves for London; a tower collapse makes them think her dead. Ten years on she tops the rich list; her jailed ex just sees her billboard.",
-          "synopsisZh": "为庆祝姐姐生日，她与未婚夫、哥哥和儿时好友一同参加600米高空攀塔挑战。登顶后，他们割断她的绳索并将她推下悬崖。她侥幸生还，揭穿众人的阴谋并解除婚约。众人再次绑架她，企图逼她认罪，她彻底断绝关系并前往伦敦；随后塔楼发生坍塌，他们误以为她已经死亡。十年后，她登上富豪榜，而身陷囹圄的前任只能从广告牌上看到她的身影。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2130966518702161921?language=en",
-          "localCoverUrl": "/data/covers/netshort-2130966518702161921.webp",
-          "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "netshort",
           "platformName": "NetShort",
           "sourceId": "2127320525796777986",
-          "position": 11,
+          "position": 10,
           "title": "Done Funding My In-Laws",
           "titleZh": "我不再供养我的姻亲",
           "tagsEn": [],
@@ -1361,187 +1347,207 @@
           "coverUrl": "/api/drama-trends/cover/netshort/2127320525796777986?language=en",
           "localCoverUrl": "/data/covers/netshort-2127320525796777986.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "netshort",
           "platformName": "NetShort",
-          "sourceId": "2130189790399840258",
+          "sourceId": "2130966518702161921",
+          "position": 11,
+          "title": "They Bet I’d Survive the Fall",
+          "titleZh": "他们打赌我会坠崖后幸存",
+          "tagsEn": [],
+          "tagsZh": [],
+          "tagLabel": "",
+          "episodes": 34,
+          "metric": null,
+          "shortSynopsis": "遭至亲背叛坠崖生还，十年后成为富豪榜前列",
+          "synopsisEn": "For her sister's birthday, she joins fiance, brother and childhood friend on a 600m tower climb. At the top they cut her rope and push her off. She survives, exposes them, voids the engagement. Abducted again to force a false confession, she cuts them off and leaves for London; a tower collapse makes them think her dead. Ten years on she tops the rich list; her jailed ex just sees her billboard.",
+          "synopsisZh": "为庆祝姐姐生日，她与未婚夫、哥哥和儿时好友一同参加600米高空攀塔挑战。登顶后，他们割断她的绳索并将她推下悬崖。她侥幸生还，揭穿众人的阴谋并解除婚约。众人再次绑架她，企图逼她认罪，她彻底断绝关系并前往伦敦；随后塔楼发生坍塌，他们误以为她已经死亡。十年后，她登上富豪榜，而身陷囹圄的前任只能从广告牌上看到她的身影。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2130966518702161921?language=en",
+          "localCoverUrl": "/data/covers/netshort-2130966518702161921.webp",
+          "language": "en",
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
+        },
+        {
+          "platform": "netshort",
+          "platformName": "NetShort",
+          "sourceId": "2124353454794936321",
           "position": 12,
-          "title": "My Broke Groom Is a Billionaire",
-          "titleZh": "我的穷新郎竟是亿万富豪",
+          "title": "Invincible Werewolf: The Gorgeous CEO's Bodyguard",
+          "titleZh": "无敌狼人：绝世美女总裁的保镖",
           "tagsEn": [],
           "tagsZh": [],
           "tagLabel": "",
-          "episodes": 60,
+          "episodes": 37,
           "metric": null,
-          "shortSynopsis": "女佣被迫嫁给伪装穷人的亿万富豪，在姐姐婚礼上迎来逆转。",
-          "synopsisEn": "Billionaire CEO Ethan poses as broke, $1M in debt in Montana, to honor his grandpa’s vow. Miller’s younger daughter rejects him, so her dad forces Hannah, treated like a maid, to marry him. Hannah gives him her late mom’s guitar to cover debt and heating bills. At her sister’s Christmas wedding, the town mocks her—until luxury cars, helicopters and tycoons descend on the church. The Millers’ schemes crumble; her brother-in-law frames Ethan, only to see him revealed as Sterling Group CEO.",
-          "synopsisZh": "亿万富豪首席执行官伊森为履行对祖父的承诺，在蒙大拿州伪装成身负100万美元债务的穷人。米勒家的小女儿拒绝他，于是父亲逼迫身份如女佣的汉娜嫁给他。汉娜把已故母亲留下的吉他交给他，用于偿还债务和取暖费。在姐姐的圣诞婚礼上，全镇都嘲笑她，直到豪车、直升机和商界巨头齐聚教堂。米勒家的阴谋土崩瓦解，她的姐夫还想陷害伊森，却亲眼见证他被揭穿为斯特林集团首席执行官。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2130189790399840258?language=en",
-          "localCoverUrl": "/data/covers/netshort-2130189790399840258.webp",
+          "shortSynopsis": "强大狼人保镖显露非凡实力，身世之谜也随之浮出水面",
+          "synopsisEn": "Selena, an ice-cold werewolf heiress, hires a greedy rogue for a million a month. He catches silver bullets and beats 12 wolves without shifting. Even elite wolves fear him! As she and her best friend fall for him, a woman in a luxury car calls him “brother,” revealing his shocking origins.",
+          "synopsisZh": "冰雪般冷漠的狼人千金塞琳娜，以每月一百万的高价雇用了一个贪婪的流浪者。他能徒手接住银弹，不变身便能击败十二只狼人，就连精英狼人也畏惧他！当塞琳娜和她的好闺蜜都爱上他时，一辆豪华轿车里的女人却叫他“哥哥”，揭示出他惊人的身世。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2124353454794936321?language=en",
+          "localCoverUrl": "/data/covers/netshort-2124353454794936321.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "netshort",
           "platformName": "NetShort",
-          "sourceId": "2131214435916775425",
+          "sourceId": "2132661138042564609",
           "position": 13,
-          "title": "The Predator's Vow: Rebirth of the Stolen Bride",
-          "titleZh": "猎手的誓言：被夺走的新娘重生",
-          "tagsEn": [],
-          "tagsZh": [],
-          "tagLabel": "",
-          "episodes": 58,
-          "metric": null,
-          "shortSynopsis": "遭未婚夫与继妹背叛后，她在他的帮助下涅槃重生",
-          "synopsisEn": "Elena gave ten years to fiance Sebastian, then learned his amnesia was a staged loyalty test and his stepsister stole her identity and destroyed her mother's heirlooms. Cast out, she vowed to leave. At her lowest, Alexander Sinclair—Sebastian's exiled uncle—quietly funded her comeback. She rose as a jewelry designer, wore the Rebirth blue diamond to the gala, and watched Sebastian unravel. Their deal became real: a black-pebble wedding band and a proposal in an anemone field.",
-          "synopsisZh": "埃莱娜花了十年等待未婚夫塞巴斯蒂安，却得知他的失忆只是一场忠诚测试，而继妹还偷走了她的身份，毁掉母亲的传家遗物。遭到抛弃后，她发誓离开。跌入人生低谷之际，塞巴斯蒂安被放逐的叔叔亚历山大·辛克莱悄然资助她东山再起。她以珠宝设计师身份崛起，佩戴重生蓝钻参加晚宴，并看着塞巴斯蒂安一步步崩溃。两人的交易最终成为现实：一枚黑卵石婚戒，以及银莲花花田中的求婚。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2131214435916775425?language=en",
-          "localCoverUrl": "/data/covers/netshort-2131214435916775425.webp",
-          "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
-        },
-        {
-          "platform": "netshort",
-          "platformName": "NetShort",
-          "sourceId": "2131213828854198274",
-          "position": 14,
-          "title": "My Weak Fiancé Is Actually a Kingpin",
-          "titleZh": "我的软弱未婚夫竟是幕后大佬",
+          "title": "Awakening of the Shadow King",
+          "titleZh": "《暗影之王的觉醒》",
           "tagsEn": [],
           "tagsZh": [],
           "tagLabel": "",
           "episodes": 60,
           "metric": null,
-          "shortSynopsis": "刺客潜入仇家，发现软弱未婚夫是幕后大佬",
-          "synopsisEn": "Assassin Maya accepts a lucrative contract to kill elite Cassian to fund her sister’s treatment. When the mission fails and exposes her, she infiltrates the Hayes family. Cassian is secretly Finn, the family’s frail second young master, whom Maya saved ten years ago. He engineered the assassination to draw her close and protect her.",
-          "synopsisZh": "刺客玛雅接下一笔 lucrative 合同，刺杀精英卡西安，为妹妹的治疗筹钱。任务失败并暴露身份后，她潜入海斯家族。卡西安其实秘密化身身为家族体弱的二公子芬恩，也正是玛雅十年前救下的人。他策划这场刺杀，只为引她靠近并保护她。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2131213828854198274?language=en",
-          "localCoverUrl": "/data/covers/netshort-2131213828854198274.webp",
+          "shortSynopsis": "醉鬼科尔文被证实是独守北境十年的暗影君王。",
+          "synopsisEn": "Colvin is the empire's useless drunk—but he's the Shadow Monarch who's held the Northern Wall alone for ten years. When envoys threaten the princess, his mask slips and the hidden god-tier heir claims his throne.",
+          "synopsisZh": "科尔文是帝国里无用的醉鬼——但他其实是独守北境长城十年的暗影君王。当使节威胁到公主时，他的伪装崩裂，这位隐藏的神级继承者夺回了他的王座。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2132661138042564609?language=en",
+          "localCoverUrl": "/data/covers/netshort-2132661138042564609.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "netshort",
           "platformName": "NetShort",
-          "sourceId": "2131213214766157825",
+          "sourceId": "2132660533211357186",
+          "position": 14,
+          "title": "Married to a Fisherman, But He Is Poseidon",
+          "titleZh": "《嫁给渔夫，可他是波塞冬》",
+          "tagsEn": [],
+          "tagsZh": [],
+          "tagLabel": "",
+          "episodes": 45,
+          "metric": null,
+          "shortSynopsis": "重生的艾洛琳嫁给渔夫，却发现对方是海神波塞冬。",
+          "synopsisEn": "Betrayed and killed by a jealous sister, Aloryn is reborn, casting a silver token into the sea to pick a husband; Poseidon, a disguised fisherman, claims it. Mocked, she still marries him. Her sister and a prince torment her into walking on burning embers—until Poseidon reveals his godhood and punishes them. Then his mother Rhea sets cruel trials, which her kindness and self-sacrifice win over.",
+          "synopsisZh": "被嫉妒的姐姐背叛并杀害的艾洛琳重生了，她将一枚银色代币投入海中挑选丈夫，伪装成渔夫的波塞冬拾起了它。众人嘲笑，她仍嫁给了他。姐姐与一位王子折磨她，让她赤足走过滚烫的余烬——直到波塞冬显露神性并惩罚他们。随后他的母亲瑞亚设下严酷试炼，而她的善良与自我牺牲最终赢得了认可。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2132660533211357186?language=en",
+          "localCoverUrl": "/data/covers/netshort-2132660533211357186.webp",
+          "language": "en",
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
+        },
+        {
+          "platform": "netshort",
+          "platformName": "NetShort",
+          "sourceId": "2132659982532796417",
           "position": 15,
-          "title": "Lady Cop's Fated Wolf Partner",
-          "titleZh": "女警命中注定的狼族搭档",
+          "title": "Seduce the Doctor, Survive the Island",
+          "titleZh": "《诱惑医生，活过这座岛》",
           "tagsEn": [],
           "tagsZh": [],
           "tagLabel": "",
-          "episodes": 31,
+          "episodes": 47,
           "metric": null,
-          "shortSynopsis": "女警与狼族强者达成交易，卷入禁忌情感漩涡",
-          "synopsisEn": "She strikes a deal with a powerful Alpha and becomes the male lead's mother—and the female lead's future mother-in-law. Yet as she's drawn into dangerous entanglements with a fiercely possessive Alpha, a rebellious son, a mysterious Elven High Priest, and a sinister Undead Lord, she becomes the center of a blazing, forbidden battle for love and possession.",
-          "synopsisZh": "她与一位强大的阿尔法达成交易，成为男主角的母亲，也成了女主角未来的婆婆。然而，随着她被卷入这位强势占有的阿尔法、桀骜不驯的儿子、神秘的精灵族大祭司以及阴险亡灵领主之间的危险纠葛，她逐渐成为一场炽烈而禁忌的爱情与占有之争的中心。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2131213214766157825?language=en",
-          "localCoverUrl": "/data/covers/netshort-2131213214766157825.webp",
+          "shortSynopsis": "实习生护士在怪物医师的岛上求生，唯有靠近他才能活命。",
+          "synopsisEn": "When thirty medical interns wake on a cursed black-sand island ruled by a devastatingly handsome chief physician who is secretly a deep-sea monster, rookie nurse Naomi Bennett must pass his brutal \"clinical assessments\" to stay alive — and the only way to survive is to get closer to the beast than she ever wanted.",
+          "synopsisZh": "三十名医学实习生在一座被诅咒的黑沙岛上醒来，统治此岛的是一位帅得惊人的总医师，而他实为深海的怪物。新人护士内奥米·贝内特必须通过他残酷的“临床考核”才能活下来——而唯一的活路，就是比她以往任何设想都更贴近那头野兽。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2132659982532796417?language=en",
+          "localCoverUrl": "/data/covers/netshort-2132659982532796417.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "netshort",
           "platformName": "NetShort",
-          "sourceId": "2129125600757596162",
+          "sourceId": "2132659290007064577",
           "position": 16,
-          "title": "Snow White! Don't Fall in Love with Your Stepmom!",
-          "titleZh": "白雪公主！别爱上你的继母！",
+          "title": "My Fake Husband Is My Daughters Billionaire Dad",
+          "titleZh": "《我的假丈夫是我女儿的亿万富翁父亲》",
           "tagsEn": [],
           "tagsZh": [],
           "tagLabel": "",
-          "episodes": 41,
+          "episodes": 61,
           "metric": null,
-          "shortSynopsis": "粉丝穿越童话世界，与白雪公主联手对抗邪恶势力。",
-          "synopsisEn": "Snow White fan Theo wakes inside the Evil Queen, binds a snarky Magic Mirror System, and vows to save her. Facing a foolish king and scheming ministers with modern know-how, he wins over wary Snow White by exposing the fake doom prophecy. When power struggles erupt, the cursed princess takes up arms—this Queen won't kill her; together they rewrite fate, a romance across status and prejudice.",
-          "synopsisZh": "白雪公主粉丝西奥醒来后发现自己身处邪恶女王的体内，并绑定了一套爱吐槽的魔法镜系统，发誓要拯救她。凭借现代知识，他应对愚蠢的国王和心怀叵测的大臣们，并通过揭穿虚假的末日预言，赢得了心存戒备的白雪公主的信任。当权力斗争爆发时，这位受诅咒的公主拿起了武器——这位女王不会伤害她；两人携手改写命运，书写了一段跨越身份与偏见的爱情。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2129125600757596162?language=en",
-          "localCoverUrl": "/data/covers/netshort-2129125600757596162.webp",
+          "shortSynopsis": "逃离逼婚的莱拉成为假阔佬妻子，却发现对方是自己孩子的父亲。",
+          "synopsisEn": "Small-town Lila flees a forced wedding, kisses a stranger in the Texas wild. Five years on, single mom to Sophia, she meets billionaire Murphy—who hires her as his fake wife. He's Sophia's father. After a forged-DNA plot and a farm showdown, they become a real family.",
+          "synopsisZh": "小镇女孩莱拉逃离一场逼婚，在德州荒野亲吻了一个陌生人。五年后，已成单亲妈妈的她带着女儿索菲娅，遇见亿万富翁墨菲——他雇她做自己的假妻子，而他正是索菲娅的父亲。在一场伪造DNA的阴谋和农场上的对峙之后，他们成了真正的一家人。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2132659290007064577?language=en",
+          "localCoverUrl": "/data/covers/netshort-2132659290007064577.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "netshort",
           "platformName": "NetShort",
-          "sourceId": "2131212261509898242",
+          "sourceId": "2132658635951484930",
           "position": 17,
-          "title": "Farewell Before Love Is Said",
-          "titleZh": "在说出爱意之前告别",
+          "title": "The Last Call He Ignored",
+          "titleZh": "《他错过的最后一个电话》",
           "tagsEn": [],
           "tagsZh": [],
           "tagLabel": "",
-          "episodes": 40,
+          "episodes": 60,
           "metric": null,
-          "shortSynopsis": "绝症女儿遭母亲误解离世，死后揭穿养姐阴谋",
-          "synopsisEn": "Terminal leukemia patient Bella, 18, begs her mother, Professor Juliet, to save her; blinded by old grudges, Juliet thinks she lies and refuses. Bella dies in despair, donating her body—and at a dissection Juliet finds her own daughter. Jealous adopted sister Anna had stolen Juliet's seal to cut off her treatment; exposed, she is punished. Regretful, Juliet founds a charity in Bella's name.",
-          "synopsisZh": "18岁的绝症患者贝拉恳求母亲朱丽叶教授救自己一命。朱丽叶因旧日恩怨而心存芥蒂，认为女儿在撒谎，断然拒绝。贝拉绝望死去并捐出遗体，尸检时，朱丽叶却发现那就是自己的亲生女儿。嫉妒的养姐安娜偷走朱丽叶的印章，企图断掉贝拉的治疗；真相曝光后，她受到惩罚。追悔莫及的朱丽叶以贝拉的名字创立了慈善基金会。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2131212261509898242?language=en",
-          "localCoverUrl": "/data/covers/netshort-2131212261509898242.webp",
+          "shortSynopsis": "女儿被困车内失踪，搜寻行动揭开了这个家庭多年的隔阂。",
+          "synopsisEn": "In the extreme heat, the daughter was left alone in the car. Lauren followed the clues to find someone. Her husband, Grant, insisted on staying with her first love from college and her children. This search and rescue operation exposed the long-standing estrangement within the family.",
+          "synopsisZh": "酷暑之下，女儿被独自留在车里。劳伦循着线索四处寻找。她的丈夫格兰特坚持要陪大学时代的初恋和两个孩子。这场搜寻与救援行动，暴露了家中由来已久的疏离与隔阂。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2132658635951484930?language=en",
+          "localCoverUrl": "/data/covers/netshort-2132658635951484930.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "netshort",
           "platformName": "NetShort",
-          "sourceId": "2131211726589337602",
+          "sourceId": "2132656828739133441",
           "position": 18,
-          "title": "Enslaved in Another World, Backed by America",
-          "titleZh": "异世界沦为奴隶，却获美国助力",
+          "title": "The Savage Hearts",
+          "titleZh": "野蛮的心",
           "tagsEn": [],
           "tagsZh": [],
           "tagLabel": "",
-          "episodes": 50,
+          "episodes": 47,
           "metric": null,
-          "shortSynopsis": "矿奴杰克借陨石与51区交易，用枪械和矿石反击",
-          "synopsisEn": "Jake is trapped and enslaved in a magical world’s mines, forced to mine four ore chunks daily or face death, with magic forbidden to commoners. A meteorite shard on him links the realm to Area 51, trading ore for Earth’s firearms. After he kills an attacking guard, a pursuing mage discovers a powerful crystal in his bullet and strikes a bargain for more.",
-          "synopsisZh": "杰克被困在一个魔法世界的矿井中，被迫每天开采四块矿石，否则就会丧命，而平民严禁使用魔法。他身上的陨石碎片将这个世界与51区相连，他用矿石换取地球上的枪支弹药。杀死前来袭击的守卫后，一名追捕他的魔法师发现他的子弹中蕴含强大水晶，于是提出交易，以换取更多矿石。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2131211726589337602?language=en",
-          "localCoverUrl": "/data/covers/netshort-2131211726589337602.webp",
+          "shortSynopsis": "女厨师为儿子手术参赛，与隐瞒身份的孩子父亲再次相遇。",
+          "synopsisEn": "Seven years ago, kitchen intern Mable had a one-night stand and gave birth alone to her son Leo, born with a heart condition. Now she enters a cooking competition to fund his surgery, only to meet again the father — superstar Brandon, heir to the wealthy Hartz family. She writes the night off as cruel fate and keeps her distance, while he hides his identity and struggles with growing feelings for her. As the truth comes out, is this bond a twist of fate or a predestined true love?",
+          "synopsisZh": "七年前，厨房实习生梅布尔与一个陌生男人共度一夜，独自生下患有心脏病的儿子利奥。如今，她参加烹饪比赛，为儿子的手术筹钱，却意外再次遇见孩子的父亲——超级明星布兰登，富裕哈茨家族的继承人。她把那一夜归咎于残酷命运，与他保持距离；他则隐瞒身份，挣扎于日益增长的感情之中。随着真相浮出水面，这段羁绊究竟是命运的捉弄，还是命中注定的真爱？",
+          "coverUrl": "/api/drama-trends/cover/netshort/2132656828739133441?language=en",
+          "localCoverUrl": "/data/covers/netshort-2132656828739133441.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "netshort",
           "platformName": "NetShort",
-          "sourceId": "2131632503159717890",
+          "sourceId": "2132658057032683522",
           "position": 19,
-          "title": "The Silent Bride of Hades",
-          "titleZh": "冥王的无声新娘",
+          "title": "The Man Who Made Me Forget Him",
+          "titleZh": "《那个让我忘记他的男人》",
+          "tagsEn": [],
+          "tagsZh": [],
+          "tagLabel": "",
+          "episodes": 53,
+          "metric": null,
+          "shortSynopsis": "DNA检测让孤儿诺拉成为豪门继承人， celebrated的“孙女”竟是冒牌货。",
+          "synopsisEn": "Nora always believed she was an unwanted orphan and a CEO's mistress. Then a DNA test flips everything: she's the long-lost heiress to the White fortune. The \"granddaughter\" everyone celebrated is a planted impostor, and the man who made her forget was shielding the truth all along.",
+          "synopsisZh": "诺拉一直以为自己是没人要的孤儿，还是某位CEO的情人。直到一次DNA检测推翻了一切：她竟是白氏家族失散多年的女继承人。众人簇拥的“孙女”其实是被人安插的冒牌货，而那个让她忘记过去的男人，一直在守护真相。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2132658057032683522?language=en",
+          "localCoverUrl": "/data/covers/netshort-2132658057032683522.webp",
+          "language": "en",
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
+        },
+        {
+          "platform": "netshort",
+          "platformName": "NetShort",
+          "sourceId": "2132010593933266946",
+          "position": 20,
+          "title": "The Runaway Bride Is My Sworn Knight",
+          "titleZh": "逃婚新娘是我的骑士",
           "tagsEn": [],
           "tagsZh": [],
           "tagLabel": "",
           "episodes": 40,
           "metric": null,
-          "shortSynopsis": "哑女嫁给冥王，以书写揭开母亲失踪与血脉真相",
-          "synopsisEn": "Cursed mute, Thalia marries Hades--the god she healed in secret, now behind a mask. His deal: marry him and the archives reveal how her mother vanished. Writing on wax instead of speaking, she uncovers a bloodline's lie. When truth breaks her silence, she claims the underworld on her own terms.",
-          "synopsisZh": "遭诅咒而无法开口的塔莉娅，嫁给了哈迪斯——那个她曾秘密治愈、如今戴着面具的神。他开出的条件是：嫁给他，档案馆便会揭示母亲失踪的真相。她在蜡板上书写代替说话，并发现血脉传承中的谎言。当真相打破她的沉默，她按照自己的方式宣示了对冥界的归属。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2131632503159717890?language=en",
-          "localCoverUrl": "/data/covers/netshort-2131632503159717890.webp",
+          "shortSynopsis": "逃婚新娘化身骑士藏身领主身边，在禁忌爱情与责任间抉择。",
+          "synopsisEn": "On her wedding day, Elowen Vale cuts her gown and vanishes as Wren Ashford--a crown-sworn knight. She hides in the wrong carriage beside Rowan Blackmere, the lord who can't hold a bride. As a forbidden bond grows and a rival closes in, she must choose her sword or the man keeping her secret.",
+          "synopsisZh": "婚礼当天，伊洛wen·韦尔割下婚纱，化作效忠王室的骑士 Wren Ashford 消失无踪。她藏进了一辆错误的马车，坐在罗文·布莱克米尔身旁——那位留不住新娘的领主。随着一段禁忌羁绊逐渐生长，敌人又步步逼近，她必须在剑与守护她秘密的男人之间作出选择。",
+          "coverUrl": "/api/drama-trends/cover/netshort/2132010593933266946?language=en",
+          "localCoverUrl": "/data/covers/netshort-2132010593933266946.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
-        },
-        {
-          "platform": "netshort",
-          "platformName": "NetShort",
-          "sourceId": "2131662960463155201",
-          "position": 20,
-          "title": "Neon Reunion",
-          "titleZh": "霓虹重逢",
-          "tagsEn": [],
-          "tagsZh": [],
-          "tagLabel": "",
-          "episodes": 39,
-          "metric": null,
-          "shortSynopsis": "昔日恋人重逢为敌，诺拉隐瞒的牺牲在太空港揭晓。",
-          "synopsisEn": "Sixteen years ago, Nora let the love of her life go. Now Adrian is back as her boss, full of hatred and set on making the woman who abandoned him pay. But the truth is she gave up everything to raise her late sister’s baby and never betrayed him. On the day he leaves for Mars, the secret finally comes out at the spaceport.",
-          "synopsisZh": "十六年前，诺拉放走了挚爱。如今阿德里安以她的上司身份归来，满怀恨意，决心让那个抛弃他的女人付出代价。但真相是，她放弃了一切去抚养已故妹妹的婴儿，从未背叛过他。就在他启程前往火星之日，秘密终于在太空港揭晓。",
-          "coverUrl": "/api/drama-trends/cover/netshort/2131662960463155201?language=en",
-          "localCoverUrl": "/data/covers/netshort-2131662960463155201.webp",
-          "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         }
       ]
     },
@@ -1549,7 +1555,7 @@
       "platform": "dramawave",
       "platformName": "DramaWave",
       "language": "en",
-      "syncedAt": "2026-12-14T22:00:23.038Z",
+      "syncedAt": "2026-12-15T22:00:06.401Z",
       "delayed": false,
       "total": 60,
       "itemCount": 20,
@@ -2211,7 +2217,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/ico5tD77Pb?language=en",
           "localCoverUrl": "/data/covers/dramawave-ico5tD77Pb.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -2283,7 +2289,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/SwylEpboia?language=en",
           "localCoverUrl": "/data/covers/dramawave-SwylEpboia.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -2353,7 +2359,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/P7zPj7NcVP?language=en",
           "localCoverUrl": "/data/covers/dramawave-P7zPj7NcVP.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -2411,7 +2417,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/1oE6s3MdB2?language=en",
           "localCoverUrl": "/data/covers/dramawave-1oE6s3MdB2.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -2479,7 +2485,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/FR0zec1HkQ?language=en",
           "localCoverUrl": "/data/covers/dramawave-FR0zec1HkQ.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -2499,7 +2505,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/j7A94APjyN?language=en",
           "localCoverUrl": "/data/covers/dramawave-j7A94APjyN.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -2567,7 +2573,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/cEgByFZUMM?language=en",
           "localCoverUrl": "/data/covers/dramawave-cEgByFZUMM.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -2643,7 +2649,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/oSfbRoyIFr?language=en",
           "localCoverUrl": "/data/covers/dramawave-oSfbRoyIFr.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -2711,7 +2717,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/myl06llGux?language=en",
           "localCoverUrl": "/data/covers/dramawave-myl06llGux.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -2773,75 +2779,13 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/QTFud5LXX8?language=en",
           "localCoverUrl": "/data/covers/dramawave-QTFud5LXX8.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
-        },
-        {
-          "platform": "dramawave",
-          "platformName": "DramaWave",
-          "sourceId": "zALq8tHA9a",
-          "position": 11,
-          "title": "How to Ride a Billionaire Cowboy",
-          "titleZh": "如何驯服 billionaire 牛仔",
-          "tagsEn": [
-            "Romance",
-            "Drama",
-            "Opposites Attract",
-            "Hidden Identity",
-            "Flash Marriage",
-            "Cheating Love",
-            "Strong Heroine",
-            "Rogue",
-            "Heiress",
-            "Cowboy",
-            "Contemporary",
-            "Small Town",
-            "Female",
-            "Steamy",
-            "Funny",
-            "Romantic",
-            "Independent",
-            "Reckless",
-            "Sassy",
-            "Hot"
-          ],
-          "tagsZh": [
-            "浪漫",
-            "剧情",
-            "冤家路窄",
-            "隐藏身份",
-            "闪婚",
-            "第三者之恋",
-            "强女主",
-            "浪子",
-            "女继承人",
-            "牛仔",
-            "现代",
-            "小镇",
-            "女性",
-            "热辣",
-            "搞笑",
-            "浪漫",
-            "独立",
-            "鲁莽",
-            "泼辣",
-            "火辣"
-          ],
-          "tagLabel": "Romance · 浪漫 · Drama · 剧情 · Opposites Attract · 冤家路窄 · Hidden Identity · 隐藏身份 · Flash Marriage · 闪婚 · Cheating Love · 第三者之恋 · Strong Heroine · 强女主 · Rogue · 浪子 · Heiress · 女继承人 · Cowboy · 牛仔 · Contemporary · 现代 · Small Town · 小镇 · Female · 女性 · Steamy · 热辣 · Funny · 搞笑 · Romantic · 浪漫 · Independent · 独立 · Reckless · 鲁莽 · Sassy · 泼辣 · Hot · 火辣",
-          "episodes": 55,
-          "metric": null,
-          "shortSynopsis": "卧底女继承人与隐藏身份的石油大亨闪婚后，在德克萨斯寻找真爱。",
-          "synopsisEn": "In Texas, everything is big—especially secrets. Undercover oil heiress Eden Harper, posing as a rodeo girl, is dumped by her fiancé and impulsively marries a reckless cowboy—who is secretly a billionaire wildcatter poised to change the future of oil. Can two people hiding everything find real love?",
-          "synopsisZh": "在德克萨斯州，一切都很大——尤其是秘密。卧底石油女继承人伊登·哈珀伪装成竞技牛仔，被未婚夫抛弃后冲动地嫁给了一个鲁莽的牛仔——而这个牛仔实际上是秘密的亿万富翁石油投机者，注定要改变石油业的未来。两个都在隐藏一切的人能否找到真爱？",
-          "coverUrl": "/api/drama-trends/cover/dramawave/zALq8tHA9a?language=en",
-          "localCoverUrl": "/data/covers/dramawave-zALq8tHA9a.webp",
-          "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
           "platformName": "DramaWave",
           "sourceId": "OVa66j40Kp",
-          "position": 12,
+          "position": 11,
           "title": "Forced to be Helen of Troy",
           "titleZh": "被迫成为海伦",
           "tagsEn": [
@@ -2907,7 +2851,69 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/OVa66j40Kp?language=en",
           "localCoverUrl": "/data/covers/dramawave-OVa66j40Kp.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
+        },
+        {
+          "platform": "dramawave",
+          "platformName": "DramaWave",
+          "sourceId": "zALq8tHA9a",
+          "position": 12,
+          "title": "How to Ride a Billionaire Cowboy",
+          "titleZh": "如何驯服 billionaire 牛仔",
+          "tagsEn": [
+            "Romance",
+            "Drama",
+            "Opposites Attract",
+            "Hidden Identity",
+            "Flash Marriage",
+            "Cheating Love",
+            "Strong Heroine",
+            "Rogue",
+            "Heiress",
+            "Cowboy",
+            "Contemporary",
+            "Small Town",
+            "Female",
+            "Steamy",
+            "Funny",
+            "Romantic",
+            "Independent",
+            "Reckless",
+            "Sassy",
+            "Hot"
+          ],
+          "tagsZh": [
+            "浪漫",
+            "剧情",
+            "冤家路窄",
+            "隐藏身份",
+            "闪婚",
+            "第三者之恋",
+            "强女主",
+            "浪子",
+            "女继承人",
+            "牛仔",
+            "现代",
+            "小镇",
+            "女性",
+            "热辣",
+            "搞笑",
+            "浪漫",
+            "独立",
+            "鲁莽",
+            "泼辣",
+            "火辣"
+          ],
+          "tagLabel": "Romance · 浪漫 · Drama · 剧情 · Opposites Attract · 冤家路窄 · Hidden Identity · 隐藏身份 · Flash Marriage · 闪婚 · Cheating Love · 第三者之恋 · Strong Heroine · 强女主 · Rogue · 浪子 · Heiress · 女继承人 · Cowboy · 牛仔 · Contemporary · 现代 · Small Town · 小镇 · Female · 女性 · Steamy · 热辣 · Funny · 搞笑 · Romantic · 浪漫 · Independent · 独立 · Reckless · 鲁莽 · Sassy · 泼辣 · Hot · 火辣",
+          "episodes": 55,
+          "metric": null,
+          "shortSynopsis": "卧底女继承人与隐藏身份的石油大亨闪婚后，在德克萨斯寻找真爱。",
+          "synopsisEn": "In Texas, everything is big—especially secrets. Undercover oil heiress Eden Harper, posing as a rodeo girl, is dumped by her fiancé and impulsively marries a reckless cowboy—who is secretly a billionaire wildcatter poised to change the future of oil. Can two people hiding everything find real love?",
+          "synopsisZh": "在德克萨斯州，一切都很大——尤其是秘密。卧底石油女继承人伊登·哈珀伪装成竞技牛仔，被未婚夫抛弃后冲动地嫁给了一个鲁莽的牛仔——而这个牛仔实际上是秘密的亿万富翁石油投机者，注定要改变石油业的未来。两个都在隐藏一切的人能否找到真爱？",
+          "coverUrl": "/api/drama-trends/cover/dramawave/zALq8tHA9a?language=en",
+          "localCoverUrl": "/data/covers/dramawave-zALq8tHA9a.webp",
+          "language": "en",
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -2975,7 +2981,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/0XMEqFZBoP?language=en",
           "localCoverUrl": "/data/covers/dramawave-0XMEqFZBoP.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -3049,7 +3055,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/WDJEinjtGm?language=en",
           "localCoverUrl": "/data/covers/dramawave-WDJEinjtGm.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -3117,13 +3123,75 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/0GTazb4nIk?language=en",
           "localCoverUrl": "/data/covers/dramawave-0GTazb4nIk.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
+        },
+        {
+          "platform": "dramawave",
+          "platformName": "DramaWave",
+          "sourceId": "XPjULsuqVL",
+          "position": 16,
+          "title": "The Homeless Girl Who Saved a Billionaire",
+          "titleZh": "拯救亿万富豪的无家可归女孩",
+          "tagsEn": [
+            "Romance",
+            "Business",
+            "Medical Drama",
+            "Hidden Identity",
+            "Counterattack",
+            "Underdog Rise",
+            "Rags to Riches",
+            "Billionaire",
+            "Strong Heroine",
+            "Doctor",
+            "Heiress",
+            "Contemporary",
+            "City",
+            "Affluent family",
+            "Female",
+            "Inspiring",
+            "Uplifting",
+            "Brilliant",
+            "Intelligent",
+            "Powerful"
+          ],
+          "tagsZh": [
+            "爱情",
+            "商业",
+            "医疗剧",
+            "隐藏身份",
+            "反击",
+            "逆袭",
+            "从乞丐到富豪",
+            "亿万富豪",
+            "强势女主",
+            "医生",
+            "女继承人",
+            "当代",
+            "都市",
+            "富裕家庭",
+            "女性",
+            "励志",
+            "振奋人心",
+            "才华横溢",
+            "聪明",
+            "强大"
+          ],
+          "tagLabel": "Romance · 爱情 · Business · 商业 · Medical Drama · 医疗剧 · Hidden Identity · 隐藏身份 · Counterattack · 反击 · Underdog Rise · 逆袭 · Rags to Riches · 从乞丐到富豪 · Billionaire · 亿万富豪 · Strong Heroine · 强势女主 · Doctor · 医生 · Heiress · 女继承人 · Contemporary · 当代 · City · 都市 · Affluent family · 富裕家庭 · Female · 女性 · Inspiring · 励志 · Uplifting · 振奋人心 · Brilliant · 才华横溢 · Intelligent · 聪明 · Powerful · 强大",
+          "episodes": 48,
+          "metric": null,
+          "shortSynopsis": "天才女医生救活亿万富豪，真实豪门继承人身份曝光",
+          "synopsisEn": "Mia, a genius doctor disguised as a tramp, uses hidden implants to revive billionaire Edward Blake after top doctors misdiagnose him. Humiliated by his wife, she wins his brother Oliver's trust—and is revealed as a powerful financial dynasty's sole heiress.",
+          "synopsisZh": "米娅是一位伪装成流浪女的天才医生。顶级医生误诊爱德华·布莱克后，她利用隐藏的植入物使其复苏。遭受妻子羞辱的她赢得了其弟弟奥利弗的信任，随后被揭示为强大金融家族唯一的女继承人。",
+          "coverUrl": "/api/drama-trends/cover/dramawave/XPjULsuqVL?language=en",
+          "localCoverUrl": "/data/covers/dramawave-XPjULsuqVL.webp",
+          "language": "en",
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
           "platformName": "DramaWave",
           "sourceId": "7kzsySJclP",
-          "position": 16,
+          "position": 17,
           "title": "They Broke Me, Now They Beg",
           "titleZh": "他们毁了我，如今他们求我",
           "tagsEn": [
@@ -3181,69 +3249,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/7kzsySJclP?language=en",
           "localCoverUrl": "/data/covers/dramawave-7kzsySJclP.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
-        },
-        {
-          "platform": "dramawave",
-          "platformName": "DramaWave",
-          "sourceId": "XPjULsuqVL",
-          "position": 17,
-          "title": "The Homeless Girl Who Saved a Billionaire",
-          "titleZh": "拯救亿万富豪的无家可归女孩",
-          "tagsEn": [
-            "Romance",
-            "Business",
-            "Medical Drama",
-            "Hidden Identity",
-            "Counterattack",
-            "Underdog Rise",
-            "Rags to Riches",
-            "Billionaire",
-            "Strong Heroine",
-            "Doctor",
-            "Heiress",
-            "Contemporary",
-            "City",
-            "Affluent family",
-            "Female",
-            "Inspiring",
-            "Uplifting",
-            "Brilliant",
-            "Intelligent",
-            "Powerful"
-          ],
-          "tagsZh": [
-            "爱情",
-            "商业",
-            "医疗剧",
-            "隐藏身份",
-            "反击",
-            "逆袭",
-            "从乞丐到富豪",
-            "亿万富豪",
-            "强势女主",
-            "医生",
-            "女继承人",
-            "当代",
-            "都市",
-            "富裕家庭",
-            "女性",
-            "励志",
-            "振奋人心",
-            "才华横溢",
-            "聪明",
-            "强大"
-          ],
-          "tagLabel": "Romance · 爱情 · Business · 商业 · Medical Drama · 医疗剧 · Hidden Identity · 隐藏身份 · Counterattack · 反击 · Underdog Rise · 逆袭 · Rags to Riches · 从乞丐到富豪 · Billionaire · 亿万富豪 · Strong Heroine · 强势女主 · Doctor · 医生 · Heiress · 女继承人 · Contemporary · 当代 · City · 都市 · Affluent family · 富裕家庭 · Female · 女性 · Inspiring · 励志 · Uplifting · 振奋人心 · Brilliant · 才华横溢 · Intelligent · 聪明 · Powerful · 强大",
-          "episodes": 48,
-          "metric": null,
-          "shortSynopsis": "天才女医生救活亿万富豪，真实豪门继承人身份曝光",
-          "synopsisEn": "Mia, a genius doctor disguised as a tramp, uses hidden implants to revive billionaire Edward Blake after top doctors misdiagnose him. Humiliated by his wife, she wins his brother Oliver's trust—and is revealed as a powerful financial dynasty's sole heiress.",
-          "synopsisZh": "米娅是一位伪装成流浪女的天才医生。顶级医生误诊爱德华·布莱克后，她利用隐藏的植入物使其复苏。遭受妻子羞辱的她赢得了其弟弟奥利弗的信任，随后被揭示为强大金融家族唯一的女继承人。",
-          "coverUrl": "/api/drama-trends/cover/dramawave/XPjULsuqVL?language=en",
-          "localCoverUrl": "/data/covers/dramawave-XPjULsuqVL.webp",
-          "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -3311,7 +3317,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/czGx6MKfOm?language=en",
           "localCoverUrl": "/data/covers/dramawave-czGx6MKfOm.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -3381,7 +3387,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/XtTulNgWI1?language=en",
           "localCoverUrl": "/data/covers/dramawave-XtTulNgWI1.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "dramawave",
@@ -3415,7 +3421,7 @@
           "coverUrl": "/api/drama-trends/cover/dramawave/h9qi4GDNrS?language=en",
           "localCoverUrl": "/data/covers/dramawave-h9qi4GDNrS.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         }
       ]
     },
@@ -3423,7 +3429,7 @@
       "platform": "goodshort",
       "platformName": "GoodShort",
       "language": "en",
-      "syncedAt": "2026-12-14T22:00:23.038Z",
+      "syncedAt": "2026-12-15T22:00:06.401Z",
       "delayed": false,
       "total": 99,
       "itemCount": 20,
@@ -3681,7 +3687,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001792583?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001792583.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -3713,7 +3719,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001781563?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001781563.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -3745,7 +3751,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001710549?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001710549.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -3777,7 +3783,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001814972?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001814972.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -3809,7 +3815,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001813359?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001813359.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -3841,7 +3847,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001801450?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001801450.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -3873,7 +3879,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001803815?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001803815.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -3905,7 +3911,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001803531?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001803531.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -3937,7 +3943,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001810865?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001810865.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -3969,7 +3975,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001803181?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001803181.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -4001,7 +4007,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001801690?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001801690.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -4033,7 +4039,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001803188?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001803188.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -4059,7 +4065,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001801113?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001801113.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -4091,7 +4097,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001799797?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001799797.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -4125,7 +4131,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001691861?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001691861.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -4157,7 +4163,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001407682?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001407682.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -4191,7 +4197,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001641559?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001641559.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -4227,7 +4233,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001730620?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001730620.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -4263,7 +4269,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001710873?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001710873.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "goodshort",
@@ -4299,7 +4305,7 @@
           "coverUrl": "/api/drama-trends/cover/goodshort/31001604947?language=en",
           "localCoverUrl": "/data/covers/goodshort-31001604947.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         }
       ]
     },
@@ -4308,7 +4314,7 @@
       "platformName": "ShortMax",
       "language": "en",
       "syncedAt": "2026-12-13T22:00:20.480Z",
-      "delayed": false,
+      "delayed": true,
       "total": 20,
       "itemCount": 20,
       "tags": [
@@ -4952,7 +4958,7 @@
       "platformName": "PineDrama",
       "language": "en",
       "syncedAt": "2026-12-13T22:00:20.480Z",
-      "delayed": false,
+      "delayed": true,
       "total": 30,
       "itemCount": 20,
       "tags": [
@@ -4991,6 +4997,7 @@
         "占有欲强的爱",
         "友情变质爱情",
         "和解",
+        "商业竞争",
         "复仇",
         "奇幻",
         "婆媳关系",
@@ -5618,7 +5625,7 @@
       "platformName": "Melolo",
       "language": "en",
       "syncedAt": "2026-12-13T22:00:20.480Z",
-      "delayed": false,
+      "delayed": true,
       "total": 19,
       "itemCount": 19,
       "tags": [],
@@ -6010,7 +6017,7 @@
       "platformName": "FlareFlow",
       "language": "en",
       "syncedAt": "2026-12-13T22:00:20.480Z",
-      "delayed": false,
+      "delayed": true,
       "total": 10,
       "itemCount": 10,
       "tags": [
@@ -6381,7 +6388,7 @@
       "platformName": "MoboReels",
       "language": "en",
       "syncedAt": "2026-12-13T22:00:20.480Z",
-      "delayed": false,
+      "delayed": true,
       "total": 50,
       "itemCount": 20,
       "tags": [
@@ -7191,7 +7198,7 @@
       "platform": "flickreels",
       "platformName": "FlickReels",
       "language": "en",
-      "syncedAt": "2026-12-14T22:00:23.038Z",
+      "syncedAt": "2026-12-15T22:00:06.401Z",
       "delayed": false,
       "total": 12,
       "itemCount": 12,
@@ -7330,7 +7337,7 @@
           "coverUrl": "/api/drama-trends/cover/flickreels/7668?language=en",
           "localCoverUrl": "/data/covers/flickreels-7668.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "flickreels",
@@ -7369,7 +7376,7 @@
           "coverUrl": "/api/drama-trends/cover/flickreels/7854?language=en",
           "localCoverUrl": "/data/covers/flickreels-7854.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "flickreels",
@@ -7400,7 +7407,7 @@
           "coverUrl": "/api/drama-trends/cover/flickreels/7667?language=en",
           "localCoverUrl": "/data/covers/flickreels-7667.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "flickreels",
@@ -7439,7 +7446,7 @@
           "coverUrl": "/api/drama-trends/cover/flickreels/6780?language=en",
           "localCoverUrl": "/data/covers/flickreels-6780.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "flickreels",
@@ -7476,7 +7483,7 @@
           "coverUrl": "/api/drama-trends/cover/flickreels/6619?language=en",
           "localCoverUrl": "/data/covers/flickreels-6619.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "flickreels",
@@ -7515,7 +7522,7 @@
           "coverUrl": "/api/drama-trends/cover/flickreels/7054?language=en",
           "localCoverUrl": "/data/covers/flickreels-7054.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "flickreels",
@@ -7556,7 +7563,7 @@
           "coverUrl": "/api/drama-trends/cover/flickreels/7550?language=en",
           "localCoverUrl": "/data/covers/flickreels-7550.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "flickreels",
@@ -7595,7 +7602,7 @@
           "coverUrl": "/api/drama-trends/cover/flickreels/7238?language=en",
           "localCoverUrl": "/data/covers/flickreels-7238.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "flickreels",
@@ -7638,7 +7645,7 @@
           "coverUrl": "/api/drama-trends/cover/flickreels/5667?language=en",
           "localCoverUrl": "/data/covers/flickreels-5667.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "flickreels",
@@ -7679,7 +7686,7 @@
           "coverUrl": "/api/drama-trends/cover/flickreels/7314?language=en",
           "localCoverUrl": "/data/covers/flickreels-7314.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "flickreels",
@@ -7718,7 +7725,7 @@
           "coverUrl": "/api/drama-trends/cover/flickreels/6787?language=en",
           "localCoverUrl": "/data/covers/flickreels-6787.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         },
         {
           "platform": "flickreels",
@@ -7759,7 +7766,7 @@
           "coverUrl": "/api/drama-trends/cover/flickreels/7067?language=en",
           "localCoverUrl": "/data/covers/flickreels-7067.webp",
           "language": "en",
-          "lastRankedAt": "2026-12-14T22:00:23.038Z"
+          "lastRankedAt": "2026-12-15T22:00:06.401Z"
         }
       ]
     },
@@ -7779,7 +7786,7 @@
       "platformName": "FlexTV",
       "language": "en",
       "syncedAt": "2026-12-13T22:00:20.480Z",
-      "delayed": false,
+      "delayed": true,
       "total": 125,
       "itemCount": 20,
       "tags": [
@@ -8853,7 +8860,7 @@
       "platformName": "VibeShort",
       "language": "en",
       "syncedAt": "2026-12-13T22:00:20.480Z",
-      "delayed": false,
+      "delayed": true,
       "total": 203,
       "itemCount": 20,
       "tags": [
@@ -8921,6 +8928,7 @@
         "动作",
         "医术",
         "医生",
+        "古代",
         "可爱宝宝",
         "名门家族",
         "命运反转",
@@ -8937,6 +8945,7 @@
         "女性",
         "女性向",
         "女继承人",
+        "女继承人互换",
         "女继承人换身",
         "婚后爱情",
         "婚后真爱",
@@ -8958,6 +8967,7 @@
         "暗黑 romance",
         "暗黑浪漫",
         "暗黑爱情",
+        "替嫁新娘",
         "替身恋情",
         "替身恋爱",
         "替身爱情",
@@ -8997,6 +9007,7 @@
         "闪婚",
         "隐藏身份",
         "青少年",
+        "青年",
         "青春",
         "顶级家族",
         "首席执行官",
@@ -9039,7 +9050,7 @@
           "sourceId": "891829",
           "position": 2,
           "title": "My Mechanic Husband Is a Hidden Trillionaire",
-          "titleZh": "",
+          "titleZh": "我的修车工丈夫竟是隐藏的亿万富翁",
           "tagsEn": [
             "Flash Marriage",
             "Elite Families",
@@ -9052,13 +9063,24 @@
             "Young Master",
             "Modern"
           ],
-          "tagsZh": [],
-          "tagLabel": "Flash Marriage · Elite Families · Secret Identity · CEO · Substitute Bride · Love After Marriage · Tit for Tat · Sweet Romance · Young Master · Modern",
+          "tagsZh": [
+            "闪婚",
+            "豪门家族",
+            "秘密身份",
+            "CEO",
+            "替嫁新娘",
+            "婚后爱情",
+            "以其人之道还治其人之身",
+            "甜宠爱情",
+            "少爷",
+            "现代"
+          ],
+          "tagLabel": "Flash Marriage · 闪婚 · Elite Families · 豪门家族 · Secret Identity · 秘密身份 · CEO · CEO · Substitute Bride · 替嫁新娘 · Love After Marriage · 婚后爱情 · Tit for Tat · 以其人之道还治其人之身 · Sweet Romance · 甜宠爱情 · Young Master · 少爷 · Modern · 现代",
           "episodes": 31,
           "metric": null,
-          "shortSynopsis": "",
+          "shortSynopsis": "豪门继承人隐姓修车成婚，遭嫌弃后以真身份让傲慢者付出代价。",
           "synopsisEn": "To honor his grandmother's dying wish, Ethan Walker, the sole heir to a powerful empire, poses as a mechanic to fulfill an arranged marriage. Chloe Bennett, his snobbish fiancée, rejects him outright. Desperate to uphold the deal, her parents push her neglected half-sister, Emma Bennett, down the aisle instead. Unlike them, Emma treats Ethan with genuine kindness and respect. When Ethan's true identity is finally exposed, the Bennetts are about to pay a heavy price for their arrogance.",
-          "synopsisZh": "",
+          "synopsisZh": "为了实现祖母临终前的心愿，强大商业帝国的唯一继承人伊桑·沃克伪装成修车工，履行一桩包办婚姻。傲慢的未婚妻克洛伊·贝内特断然拒绝了他。为了维持这桩婚事，她的父母只得把长期被忽视的同父异母妹妹艾玛·贝内特推上婚礼红毯。与他们不同，艾玛真诚而尊重地对待伊桑。当伊桑的真实身份最终曝光时，贝内特一家将为自己的傲慢付出沉重代价。",
           "coverUrl": "/api/drama-trends/cover/vibeshort/891829?language=en",
           "localCoverUrl": "/data/covers/vibeshort-891829.webp",
           "language": "en",
